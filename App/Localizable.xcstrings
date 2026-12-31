@@ -1,0 +1,7920 @@
+{
+  "sourceLanguage": "zh-Hans",
+  "version": "1.0",
+  "strings": {
+    "只有这个进程和它的子进程直连，免得代理又绕回它自己。同名的其他程序照常走规则。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Only this process and the ones it starts connect directly, so the proxy never loops back to itself. Other programs with the same name follow your rules."
+          }
+        }
+      }
+    },
+    "%@（进程 %@，监听 %@）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ (process %2$@, port %3$@)"
+          }
+        }
+      }
+    },
+    "关于 AppRoute": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "About AppRoute"
+          }
+        }
+      }
+    },
+    "关于 AppRoute…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "About AppRoute…"
+          }
+        }
+      }
+    },
+    "管理许可证": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Manage License"
+          }
+        }
+      }
+    },
+    "管理许可证…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Manage License…"
+          }
+        }
+      }
+    },
+    "版本 %@（构建 %@）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Version %@ (Build %@)"
+          }
+        }
+      }
+    },
+    "退款政策": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refunds"
+          }
+        }
+      }
+    },
+    "隐私政策": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privacy"
+          }
+        }
+      }
+    },
+    "服务条款": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terms"
+          }
+        }
+      }
+    },
+    "数据使用": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Data Usage"
+          }
+        }
+      }
+    },
+    "试用 · 剩 %lld 天": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Trial · %lld day left"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Trial · %lld days left"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "试用已结束": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trial ended"
+          }
+        }
+      }
+    },
+    "继续试用": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue Trial"
+          }
+        }
+      }
+    },
+    "输入许可证…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter License…"
+          }
+        }
+      }
+    },
+    "购买后可解除试用限制并支持后续更新。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buy a license to keep using approute after the trial."
+          }
+        }
+      }
+    },
+    "试用期已结束。购买许可证后可继续使用全部功能。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your trial has ended. Buy a license to keep using all features."
+          }
+        }
+      }
+    },
+    "试用期已结束。购买许可证后可继续使用全部功能，或粘贴已购买的许可证密钥。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your trial has ended. Buy a license to keep using all features, or paste a license key you already own."
+          }
+        }
+      }
+    },
+    "试用中，可使用全部功能。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You have full access during the trial."
+          }
+        }
+      }
+    },
+    "试用期内可使用全部功能；购买许可证解除限制并支持后续更新。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You have full access during the trial. Buy a license to keep using approute afterward."
+          }
+        }
+      }
+    },
+    "通用": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "General"
+          }
+        }
+      }
+    },
+    "语言": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Language"
+          }
+        }
+      }
+    },
+    "跟随系统": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Follow System"
+          }
+        }
+      }
+    },
+    "简体中文": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chinese, Simplified"
+          }
+        }
+      }
+    },
+    "English": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "English"
+          }
+        }
+      }
+    },
+    "代理": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proxy"
+          }
+        }
+      }
+    },
+    "系统扩展": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "System Extension"
+          }
+        }
+      }
+    },
+    "启用": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enable"
+          }
+        }
+      }
+    },
+    "打开系统设置": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open System Settings"
+          }
+        }
+      }
+    },
+    "扩展加载失败：%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Extension failed to load: %@"
+          }
+        }
+      }
+    },
+    "重启接管": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restart Routing"
+          }
+        }
+      }
+    },
+    "停止接管": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop Routing"
+          }
+        }
+      }
+    },
+    "SOCKS5 代理": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SOCKS5 proxy"
+          }
+        }
+      }
+    },
+    "逐连接抓包（.dmp）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Per-connection capture (.dmp)"
+          }
+        }
+      }
+    },
+    "内置规则": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Built-in Rules"
+          }
+        }
+      }
+    },
+    "未接入": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not connected"
+          }
+        }
+      }
+    },
+    "安装中…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installing…"
+          }
+        }
+      }
+    },
+    "未安装": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not installed"
+          }
+        }
+      }
+    },
+    "引擎正常": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Routing traffic"
+          }
+        }
+      }
+    },
+    "扩展未接入": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Extension not connected"
+          }
+        }
+      }
+    },
+    "扩展安装中…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installing extension…"
+          }
+        }
+      }
+    },
+    "扩展未安装": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Extension not installed"
+          }
+        }
+      }
+    },
+    "暂无流量": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No traffic yet"
+          }
+        }
+      }
+    },
+    "紧急恢复直连（重置接管）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Emergency: Go Direct and Reset"
+          }
+        }
+      }
+    },
+    "设置…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings…"
+          }
+        }
+      }
+    },
+    "忽略": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ignore"
+          }
+        }
+      }
+    },
+    "配置档案": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Profiles"
+          }
+        }
+      }
+    },
+    "应用": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App"
+          }
+        }
+      }
+    },
+    "规则": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rules"
+          }
+        }
+      }
+    },
+    "代理服务器": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proxy server"
+          }
+        }
+      }
+    },
+    "完成": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
+          }
+        }
+      }
+    },
+    "活动": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activity"
+          }
+        }
+      }
+    },
+    "仅活动": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Active only"
+          }
+        }
+      }
+    },
+    "清除记录": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear"
+          }
+        }
+      }
+    },
+    "清除全部连接记录？": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear all connections?"
+          }
+        }
+      }
+    },
+    "清除": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear"
+          }
+        }
+      }
+    },
+    "取消": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        }
+      }
+    },
+    "只清空「活动」页显示的连接记录，不影响已生效的规则或累计流量统计。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clears only the connections shown in Activity. Rules and traffic totals aren't affected."
+          }
+        }
+      }
+    },
+    "标识": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Identifier"
+          }
+        }
+      }
+    },
+    "目标": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Destination"
+          }
+        }
+      }
+    },
+    "端口": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Port"
+          }
+        }
+      }
+    },
+    "状态": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Status"
+          }
+        }
+      }
+    },
+    "已放行": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bypassed"
+          }
+        }
+      }
+    },
+    "流量": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Traffic"
+          }
+        }
+      }
+    },
+    "走代理": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Via proxy"
+          }
+        }
+      }
+    },
+    "直连": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Direct"
+          }
+        }
+      }
+    },
+    "拦截": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Block"
+          }
+        }
+      }
+    },
+    "为这条连接建规则": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create rule for this connection"
+          }
+        }
+      }
+    },
+    "已关闭": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Closed"
+          }
+        }
+      }
+    },
+    "失败": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed"
+          }
+        }
+      }
+    },
+    "还没有连接": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Connections Yet"
+          }
+        }
+      }
+    },
+    "扩展被批准并有流量后，每条连接会实时出现在这里。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Once the extension is allowed and apps go online, each connection appears here."
+          }
+        }
+      }
+    },
+    "时长 / 状态": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Status"
+          }
+        }
+      }
+    },
+    "规则 · 代理": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rule · Proxy"
+          }
+        }
+      }
+    },
+    "发送": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sent"
+          }
+        }
+      }
+    },
+    "接收": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Received"
+          }
+        }
+      }
+    },
+    "速率": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rate"
+          }
+        }
+      }
+    },
+    "代理 · SOCKS5": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proxy · SOCKS5"
+          }
+        }
+      }
+    },
+    "代理 · HTTP": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proxy · HTTP"
+          }
+        }
+      }
+    },
+    "还没有规则": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No rules yet"
+          }
+        }
+      }
+    },
+    "动作": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Action"
+          }
+        }
+      }
+    },
+    "编辑…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit…"
+          }
+        }
+      }
+    },
+    "上移": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Move Up"
+          }
+        }
+      }
+    },
+    "下移": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Move Down"
+          }
+        }
+      }
+    },
+    "删除": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete"
+          }
+        }
+      }
+    },
+    "停用": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disable"
+          }
+        }
+      }
+    },
+    "添加规则": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add Rule"
+          }
+        }
+      }
+    },
+    "删除选中": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete Selected"
+          }
+        }
+      }
+    },
+    "上移（优先级更高）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Move Up (Higher Priority)"
+          }
+        }
+      }
+    },
+    "从上到下，首个命中生效": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Checked top to bottom. The first match applies"
+          }
+        }
+      }
+    },
+    "编辑规则": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit Rule"
+          }
+        }
+      }
+    },
+    "保存": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save"
+          }
+        }
+      }
+    },
+    "添加": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add"
+          }
+        }
+      }
+    },
+    "还没有代理服务器": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No proxy servers yet"
+          }
+        }
+      }
+    },
+    "协议": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Protocol"
+          }
+        }
+      }
+    },
+    "用户名": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Username"
+          }
+        }
+      }
+    },
+    "设为使用中": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Make Active"
+          }
+        }
+      }
+    },
+    "添加代理服务器": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add Proxy Server"
+          }
+        }
+      }
+    },
+    "单台": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Single"
+          }
+        }
+      }
+    },
+    "代理链": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chain"
+          }
+        }
+      }
+    },
+    "故障转移": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failover"
+          }
+        }
+      }
+    },
+    "负载均衡": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Load Balancing"
+          }
+        }
+      }
+    },
+    "地址": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Address"
+          }
+        }
+      }
+    },
+    "还没有扫描到应用": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No apps scanned yet"
+          }
+        }
+      }
+    },
+    "走法": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Route"
+          }
+        }
+      }
+    },
+    "此应用（%lld 个）": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "This app"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "These apps (%lld)"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "还没有档案。用下面的「存为新档案」把当前配置存一份。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No profiles yet. Use “Save as New” below to save the current setup."
+          }
+        }
+      }
+    },
+    "载入": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Load"
+          }
+        }
+      }
+    },
+    "存为新档案": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save as New"
+          }
+        }
+      }
+    },
+    "事件日志": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Log"
+          }
+        }
+      }
+    },
+    "自动 · 回环旁路": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatic · Loop bypass"
+          }
+        }
+      }
+    },
+    "自动 · 本地代理直连": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatic · Local proxy, direct"
+          }
+        }
+      }
+    },
+    "默认直连": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Direct by default"
+          }
+        }
+      }
+    },
+    "approute · 按进程代理": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "approute · Per-App Proxy"
+          }
+        }
+      }
+    },
+    "开始使用": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Get Started"
+          }
+        }
+      }
+    },
+    "PAC 脚本 · %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PAC script · %@"
+          }
+        }
+      }
+    },
+    "活跃": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Active"
+          }
+        }
+      }
+    },
+    "关闭详情": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close details"
+          }
+        }
+      }
+    },
+    "清空过滤": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear filter"
+          }
+        }
+      }
+    },
+    "设置": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        }
+      }
+    },
+    "打开设置": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Settings"
+          }
+        }
+      }
+    },
+    "启用扩展": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enable Extension"
+          }
+        }
+      }
+    },
+    "上一步": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back"
+          }
+        }
+      }
+    },
+    "继续": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue"
+          }
+        }
+      }
+    },
+    "出口 IP": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exit IP"
+          }
+        }
+      }
+    },
+    "设为使用中（不指定代理的规则默认走它）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Make active. Rules that don't name a proxy use it."
+          }
+        }
+      }
+    },
+    "检测中…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Checking…"
+          }
+        }
+      }
+    },
+    "失败：%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed: %@"
+          }
+        }
+      }
+    },
+    "放行": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bypass"
+          }
+        }
+      }
+    },
+    "拖动调整日志区高度": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drag to resize the log area"
+          }
+        }
+      }
+    },
+    "链 · %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chain · %@"
+          }
+        }
+      }
+    },
+    "故障转移 · %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failover · %@"
+          }
+        }
+      }
+    },
+    "负载均衡 · %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Load Balancing · %@"
+          }
+        }
+      }
+    },
+    "许可证": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "License"
+          }
+        }
+      }
+    },
+    "激活数": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activations"
+          }
+        }
+      }
+    },
+    "到期": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Expires"
+          }
+        }
+      }
+    },
+    "类型": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Type"
+          }
+        }
+      }
+    },
+    "买断（永久）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "One-time purchase"
+          }
+        }
+      }
+    },
+    "刷新校验": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check Again"
+          }
+        }
+      }
+    },
+    "本机停用": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deactivate This Mac"
+          }
+        }
+      }
+    },
+    "激活": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activate"
+          }
+        }
+      }
+    },
+    "购买许可证": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buy License"
+          }
+        }
+      }
+    },
+    "已授权": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licensed"
+          }
+        }
+      }
+    },
+    "校验中…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Checking…"
+          }
+        }
+      }
+    },
+    "离线宽限中（暂时联系不上授权服务，仍可使用）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Offline. The license server can't be reached, but you can keep using approute for now."
+          }
+        }
+      }
+    },
+    "停用中…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deactivating…"
+          }
+        }
+      }
+    },
+    "激活中…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activating…"
+          }
+        }
+      }
+    },
+    "未激活": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not activated"
+          }
+        }
+      }
+    },
+    "已吊销": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revoked"
+          }
+        }
+      }
+    },
+    "已过期": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Expired"
+          }
+        }
+      }
+    },
+    "激活未完成": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activation incomplete"
+          }
+        }
+      }
+    },
+    "激活名额已用尽：请在其它设备「本机停用」后再试，或联系支持。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activation limit reached. Deactivate another Mac and try again, or contact support."
+          }
+        }
+      }
+    },
+    "暂时无法连接授权服务，请检查网络后重试。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Can't reach the license server right now. Check your connection and try again."
+          }
+        }
+      }
+    },
+    "「本机停用」释放一个激活名额，便于换机后在新机激活。授权信息保存在系统钥匙串。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deactivating this Mac frees an activation for another one. License info is stored in your Keychain."
+          }
+        }
+      }
+    },
+    "此许可证已被吊销（退款/拒付）。如有疑问请通过退款政策页的联系入口联系我们。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This license was revoked after a refund or chargeback. For questions, use the contact link on the refunds page."
+          }
+        }
+      }
+    },
+    "此许可证已过期。续订后可重新激活。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This license has expired. Renew to reactivate."
+          }
+        }
+      }
+    },
+    "为 %@:%u 建规则": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create rule for %@:%u"
+          }
+        }
+      }
+    },
+    "流量转发工具：按进程接管 Mac 上的网络流量，再按你定的规则转发到你自己的代理服务，或直连、拦截。approute 不提供代理服务，也不托管任何节点。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Routes each app's network traffic by your rules: through your own proxy, directly, or not at all. approute doesn't provide a proxy service or host any servers."
+          }
+        }
+      }
+    },
+    "试用中，剩 %lld 天": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Trial: %lld day left"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Trial: %lld days left"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "新版本待重启生效 · 仍在接管": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update pending a restart"
+          }
+        }
+      }
+    },
+    "已装新版本，但系统要重启电脑后才会换到它；当前仍由旧版本扩展接管流量，功能不受影响。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS switches to the new version after you restart your Mac. Until then the previous version keeps working."
+          }
+        }
+      }
+    },
+    "已接管（新版本待重启电脑生效）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Routing (update pending a Mac restart)"
+          }
+        }
+      }
+    },
+    "网络": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Network"
+          }
+        }
+      }
+    },
+    "诊断": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnostics"
+          }
+        }
+      }
+    },
+    "外观": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appearance"
+          }
+        }
+      }
+    },
+    "本机地址": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Local addresses"
+          }
+        }
+      }
+    },
+    "始终直连": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Always direct"
+          }
+        }
+      }
+    },
+    "系统扩展已启用": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "System extension enabled"
+          }
+        }
+      }
+    },
+    "引擎正在接管": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Traffic is being routed"
+          }
+        }
+      }
+    },
+    "与扩展的通讯正常": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Extension is reachable"
+          }
+        }
+      }
+    },
+    "规则已送达扩展": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rules delivered to extension"
+          }
+        }
+      }
+    },
+    "扩展是最新版本": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Extension is up to date"
+          }
+        }
+      }
+    },
+    "没有其他软件抢占网络": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No other app is taking over"
+          }
+        }
+      }
+    },
+    "一切正常": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Everything looks good"
+          }
+        }
+      }
+    },
+    "有 %lld 项需要处理": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld item needs attention"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld items need attention"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "网络出问题时": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If the network misbehaves"
+          }
+        }
+      }
+    },
+    "升级后不转发流量时用": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use when traffic stops after an update"
+          }
+        }
+      }
+    },
+    "重启": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restart"
+          }
+        }
+      }
+    },
+    "所有应用立刻恢复直连": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All apps connect directly right away"
+          }
+        }
+      }
+    },
+    "停止": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop"
+          }
+        }
+      }
+    },
+    "重置": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reset"
+          }
+        }
+      }
+    },
+    "移除系统里的代理配置，扩展保持安装": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Removes the network configuration. The extension stays installed."
+          }
+        }
+      }
+    },
+    "已停止接管，应用全部直连": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stopped. All apps are direct"
+          }
+        }
+      }
+    },
+    "恢复接管": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resume Routing"
+          }
+        }
+      }
+    },
+    "%lld 条连接": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld connection"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld connections"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "打开诊断…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Diagnostics…"
+          }
+        }
+      }
+    },
+    "%lld 台": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld proxy"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld proxies"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "没有代理": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No proxy"
+          }
+        }
+      }
+    },
+    "没有指定代理的规则走它": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Used by rules that don't name a proxy"
+          }
+        }
+      }
+    },
+    "选一台会切回单台": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choosing one switches back to Single"
+          }
+        }
+      }
+    },
+    "管理代理…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Manage Proxies…"
+          }
+        }
+      }
+    },
+    "试用剩 %lld 天": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Trial: %lld day left"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Trial: %lld days left"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "连不上": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unreachable"
+          }
+        }
+      }
+    },
+    "%lld 条值得看": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld worth a look"
+          }
+        }
+      }
+    },
+    "原始日志": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Raw Log"
+          }
+        }
+      }
+    },
+    "在访达中打开逐条连接的原始日志（JSONL）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show the raw per-connection log (JSONL) in Finder"
+          }
+        }
+      }
+    },
+    "已拦截": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blocked"
+          }
+        }
+      }
+    },
+    "第一次联网，连的是 %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "connected for the first time, to %@"
+          }
+        }
+      }
+    },
+    "连接 %@ 被拦截，当天 %lld 次": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "was blocked from %1$@ (%#@n@ that day)"
+          },
+          "substitutions": {
+            "n": {
+              "argNum": 2,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "one": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg time"
+                    }
+                  },
+                  "other": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg times"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "当天往 %@ 发出 %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sent %2$@ to %1$@ that day"
+          }
+        }
+      }
+    },
+    "点下面的「＋」，选一个应用就能开始。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Click + below and choose an app to start."
+          }
+        }
+      }
+    },
+    "顺序": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Order"
+          }
+        }
+      }
+    },
+    "拖动可调整顺序": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drag to reorder"
+          }
+        }
+      }
+    },
+    "任意应用": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Any app"
+          }
+        }
+      }
+    },
+    "所有目标": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All destinations"
+          }
+        }
+      }
+    },
+    "端口 %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "port %@"
+          }
+        }
+      }
+    },
+    "今天命中": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Matches today"
+          }
+        }
+      }
+    },
+    "已停用": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Off"
+          }
+        }
+      }
+    },
+    "被第 %lld 条挡住": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Covered by rule %lld"
+          }
+        }
+      }
+    },
+    "第 %lld 条范围更大又排在前面，这条永远轮不到。把它拖到上面去。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rule %lld is broader and comes first, so this one never applies. Drag this one above it."
+          }
+        }
+      }
+    },
+    "还没有": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "None yet"
+          }
+        }
+      }
+    },
+    "%lld 次": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld time"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld times"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "启用这条规则": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enable this rule"
+          }
+        }
+      }
+    },
+    "编辑选中": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit Selected"
+          }
+        }
+      }
+    },
+    "编辑选中（也可双击，或选中后按 Return）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit selected. You can also double-click or press Return."
+          }
+        }
+      }
+    },
+    "删除规则": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete Rule"
+          }
+        }
+      }
+    },
+    "本地代理进程，自动旁路，不受规则影响：": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Local proxy apps, always bypassed:"
+          }
+        }
+      }
+    },
+    "试一下": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try it"
+          }
+        }
+      }
+    },
+    "访问": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "visits"
+          }
+        }
+      }
+    },
+    "例如 www.example.com": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "e.g. www.example.com"
+          }
+        }
+      }
+    },
+    "本地代理进程，自动旁路": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Local proxy app, always bypassed"
+          }
+        }
+      }
+    },
+    "命中第 %lld 条": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Matches rule %lld"
+          }
+        }
+      }
+    },
+    "没有命中规则，默认直连": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No rule matches. Direct by default"
+          }
+        }
+      }
+    },
+    "填一个网址，看它会怎么走": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter an address to see its route"
+          }
+        }
+      }
+    },
+    "按标识匹配": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Match by identifier"
+          }
+        }
+      }
+    },
+    "按标识匹配…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Match by Identifier…"
+          }
+        }
+      }
+    },
+    "com.google.* 或进程名": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "com.google.* or a process name"
+          }
+        }
+      }
+    },
+    "留空表示所有目标，或 *.google.com": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Empty for all, or *.google.com"
+          }
+        }
+      }
+    },
+    "留空表示任意，或 443，或 80-443": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Empty for any, or 443, or 80-443"
+          }
+        }
+      }
+    },
+    "默认（跟随使用中）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Default (the active proxy)"
+          }
+        }
+      }
+    },
+    "删除这台代理？": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete this proxy?"
+          }
+        }
+      }
+    },
+    "没有规则在用它。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No rules use it."
+          }
+        }
+      }
+    },
+    "点下面的「＋」，粘贴一个地址就行。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Click + below and paste an address."
+          }
+        }
+      }
+    },
+    "参与": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Included"
+          }
+        }
+      }
+    },
+    "使用中": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Active"
+          }
+        }
+      }
+    },
+    "让这台参与路由": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Include this proxy in routing"
+          }
+        }
+      }
+    },
+    "延迟": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Latency"
+          }
+        }
+      }
+    },
+    "查一下": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check"
+          }
+        }
+      }
+    },
+    "经这台代理访问 api.ipify.org，看它从哪个地址出网": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visits api.ipify.org through this proxy to see its exit address"
+          }
+        }
+      }
+    },
+    "谁在用": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Used by"
+          }
+        }
+      }
+    },
+    "没有": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "None"
+          }
+        }
+      }
+    },
+    "%lld 条规则，%lld 条连接": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rules: %lld, connections: %lld"
+          }
+        }
+      }
+    },
+    "检测延迟": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check Latency"
+          }
+        }
+      }
+    },
+    "查出口 IP": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check Exit IP"
+          }
+        }
+      }
+    },
+    "删除…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete…"
+          }
+        }
+      }
+    },
+    "重新检测": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check Again"
+          }
+        }
+      }
+    },
+    "重新检测延迟": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check latency again"
+          }
+        }
+      }
+    },
+    "打开这一页时检测一次延迟": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Latency is checked once when this page opens"
+          }
+        }
+      }
+    },
+    "拖动行调整顺序": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drag rows to reorder"
+          }
+        }
+      }
+    },
+    "还没有选参与的代理": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No proxies selected yet"
+          }
+        }
+      }
+    },
+    "等 %lld 台": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld in total"
+          }
+        }
+      }
+    },
+    "断开时换": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "if down"
+          }
+        }
+      }
+    },
+    "依次穿过每一台，拖动下表的行改顺序。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Goes through each proxy in turn. Drag rows below to reorder."
+          }
+        }
+      }
+    },
+    "先走第一台，连不上再换下一台。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uses the first proxy, then the next if it can't connect."
+          }
+        }
+      }
+    },
+    "粘贴地址": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paste"
+          }
+        }
+      }
+    },
+    "已识别，填好了": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recognized and filled in"
+          }
+        }
+      }
+    },
+    "还不完整，需要主机和端口": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Incomplete: needs a host and port"
+          }
+        }
+      }
+    },
+    "可选": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Optional"
+          }
+        }
+      }
+    },
+    "密码": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Password"
+          }
+        }
+      }
+    },
+    "夜空": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Night"
+          }
+        }
+      }
+    },
+    "白昼": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Day"
+          }
+        }
+      }
+    },
+    "刚刚": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "just now"
+          }
+        }
+      }
+    },
+    "%lld 分": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lldm"
+          }
+        }
+      }
+    },
+    "%lld 时 %lld 分": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lldh %lldm"
+          }
+        }
+      }
+    },
+    "%lld 天": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lldd"
+          }
+        }
+      }
+    },
+    "%@ 发出 %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ sent %@"
+          }
+        }
+      }
+    },
+    "今天每半小时发出的流量，最高：%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Data sent per half hour today, peak: %@"
+          }
+        }
+      }
+    },
+    "登录时自动打开": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open at login"
+          }
+        }
+      }
+    },
+    "approute 没在运行时不会接管流量，规则也不起作用。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your rules only apply while approute is running."
+          }
+        }
+      }
+    },
+    "还要在系统设置的「登录项」里允许": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Also needs to be allowed in System Settings under Login Items"
+          }
+        }
+      }
+    },
+    "接管流量靠它，首次要在系统设置里允许一次。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Routes your traffic. You need to allow it once in System Settings."
+          }
+        }
+      }
+    },
+    "走代理的应用发 UDP 时怎么办": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What to do when a proxied app sends UDP"
+          }
+        }
+      }
+    },
+    "127.0.0.1、::1、localhost，不可关闭。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "127.0.0.1, ::1 and localhost. Can't be turned off."
+          }
+        }
+      }
+    },
+    "本地代理程序": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Local proxy apps"
+          }
+        }
+      }
+    },
+    "推荐。应用会自动改用 TCP 走代理，不会泄漏访问目标。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recommended. Apps fall back to TCP through the proxy, so destinations don't leak."
+          }
+        }
+      }
+    },
+    "游戏、语音通话需要 UDP 时用。会绕过代理，可能暴露访问目标。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For games and calls that need UDP. Bypasses the proxy and may reveal destinations."
+          }
+        }
+      }
+    },
+    "已启用": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enabled"
+          }
+        }
+      }
+    },
+    "等你允许": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waiting for approval"
+          }
+        }
+      }
+    },
+    "扩展没在运行，所有应用都是直连。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The extension isn't running, so every app connects directly."
+          }
+        }
+      }
+    },
+    "你手动停止了接管，所有应用都是直连。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You stopped routing, so every app connects directly."
+          }
+        }
+      }
+    },
+    "连不上扩展，规则送不进去，活动列表也是空的。常见于刚升级后；重启接管不管用时请重启电脑。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Can't reach the extension, so rules don't get through and Activity stays empty. Common right after an update. If restarting routing doesn't help, restart your Mac."
+          }
+        }
+      }
+    },
+    "扩展里的规则和这里不一致，正在自动重发。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The extension has different rules. Sending them again."
+          }
+        }
+      }
+    },
+    "正在用旧扩展（运行 %@、已安装 %@）。重启接管不管用时请重启电脑。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An old extension is running (running %@, installed %@). If restarting routing doesn't help, restart your Mac."
+          }
+        }
+      }
+    },
+    "其他软件的虚拟网卡也在接管（%@）。若来自代理软件，请关掉它的 TUN 模式；普通 VPN 可忽略。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Another app's virtual interface is also routing traffic (%@). If it's a proxy app, turn off its TUN mode. You can ignore a regular VPN."
+          }
+        }
+      }
+    },
+    "未通过：%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not passed: %@"
+          }
+        }
+      }
+    },
+    "重新按规则转发流量": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Route traffic by your rules again"
+          }
+        }
+      }
+    },
+    "恢复": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resume"
+          }
+        }
+      }
+    },
+    "把每条连接的原始内容存成文件，很占磁盘，也可能包含隐私。查完问题记得关。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saves the raw contents of every connection. Uses a lot of disk space and may include private data. Turn it off when you're done."
+          }
+        }
+      }
+    },
+    "添加代理…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add Proxy…"
+          }
+        }
+      }
+    },
+    "在活动里只看它的连接": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show only its connections in Activity"
+          }
+        }
+      }
+    },
+    "打开主窗口": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open AppRoute"
+          }
+        }
+      }
+    },
+    "退出 AppRoute": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quit AppRoute"
+          }
+        }
+      }
+    },
+    "更多": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "More"
+          }
+        }
+      }
+    },
+    "重新校验": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check Again"
+          }
+        }
+      }
+    },
+    "激活 AppRoute": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activate AppRoute"
+          }
+        }
+      }
+    },
+    "打开设置与恢复工具": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Settings and Recovery Tools"
+          }
+        }
+      }
+    },
+    "输入购买后获得的许可证密钥，激活后才能启动网络接管与编辑规则。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter the license key you received after purchase. Routing and rule editing need an active license."
+          }
+        }
+      }
+    },
+    "正在激活许可证…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activating license…"
+          }
+        }
+      }
+    },
+    "此许可证已被吊销。你可以输入新的许可证密钥，或联系支持。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This license was revoked. Enter a new key or contact support."
+          }
+        }
+      }
+    },
+    "许可证已过期或离线宽限已耗尽。联网后可重新校验，续订后会恢复。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The license expired or the offline grace period ended. Go online to check again, or renew to restore access."
+          }
+        }
+      }
+    },
+    "激活未完成，请检查密钥或网络后重试。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activation didn't finish. Check the key or your network and try again."
+          }
+        }
+      }
+    },
+    "正在重新校验许可证…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Checking license…"
+          }
+        }
+      }
+    },
+    "许可证已激活。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "License activated."
+          }
+        }
+      }
+    },
+    "未授权 · 接管已停止": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No license. Routing stopped"
+          }
+        }
+      }
+    },
+    "激活许可证后才会启动网络接管与开放规则编辑。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Routing and rule editing need an active license."
+          }
+        }
+      }
+    },
+    "连不上网络扩展": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Can't reach the extension"
+          }
+        }
+      }
+    },
+    "规则送不到扩展，活动列表也收不到连接。重启接管通常能修好。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rules don't get through and Activity stays empty. Restarting routing usually fixes it."
+          }
+        }
+      }
+    },
+    "启用网络扩展后才会接管流量。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enable the network extension to route traffic."
+          }
+        }
+      }
+    },
+    "扩展待批准": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Extension needs approval"
+          }
+        }
+      }
+    },
+    "在「登录项与扩展 → 网络扩展」里打开 approute，就会开始接管。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn on approute in Login Items & Extensions → Network Extensions to start."
+          }
+        }
+      }
+    },
+    "扩展已停用": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Extension turned off"
+          }
+        }
+      }
+    },
+    "在「登录项与扩展 → 网络扩展」里重新打开 approute，最多 30 秒后自动恢复。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn approute back on in Login Items & Extensions → Network Extensions. It resumes within 30 seconds."
+          }
+        }
+      }
+    },
+    "第 %lld 步，共 %lld 步": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Step %lld of %lld"
+          }
+        }
+      }
+    },
+    "开始": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next"
+          }
+        }
+      }
+    },
+    "以后再说": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not Now"
+          }
+        }
+      }
+    },
+    "先不用代理，开始使用": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start Without a Proxy"
+          }
+        }
+      }
+    },
+    "看清每个应用在往哪里发": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "See where every app sends data"
+          }
+        }
+      }
+    },
+    "approute 按应用管理这台 Mac 的网络，不改动应用本身。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "approute manages this Mac's network app by app, without changing the apps."
+          }
+        }
+      }
+    },
+    "谁在联网，一目了然": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Know who's online"
+          }
+        }
+      }
+    },
+    "每个应用连了哪里、发了多少，都会列出来。新应用第一次联网、突然发出很多数据，会单独记下来。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "See where each app connects and how much it sends. First-time connections and large uploads are logged separately."
+          }
+        }
+      }
+    },
+    "每个应用单独决定": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Decide app by app"
+          }
+        }
+      }
+    },
+    "走代理、直连，或者直接拦截。点一条连接就能建规则，马上生效。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use a proxy, connect directly, or block. Click a connection to make a rule. It applies right away."
+          }
+        }
+      }
+    },
+    "不会悄悄出岔子": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No silent failures"
+          }
+        }
+      }
+    },
+    "连接记录只留在这台 Mac 上。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connection history stays on this Mac."
+          }
+        }
+      }
+    },
+    "允许网络扩展": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow the network extension"
+          }
+        }
+      }
+    },
+    "接管流量要靠一个系统扩展。macOS 要求你亲自允许一次。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "approute routes traffic with a system extension. macOS needs you to allow it once."
+          }
+        }
+      }
+    },
+    "点「启用扩展」": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Click Enable Extension"
+          }
+        }
+      }
+    },
+    "系统会弹出提示，选「打开系统设置」。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When macOS asks, choose Open System Settings."
+          }
+        }
+      }
+    },
+    "在系统设置里打开 approute": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn on approute in System Settings"
+          }
+        }
+      }
+    },
+    "位置：登录项与扩展 → 网络扩展。需要输入开机密码或用触控 ID。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Go to Login Items & Extensions → Network Extensions. You'll need your password or Touch ID."
+          }
+        }
+      }
+    },
+    "回到这里": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Come back here"
+          }
+        }
+      }
+    },
+    "允许后会自动进入下一步。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The next step opens by itself once it's allowed."
+          }
+        }
+      }
+    },
+    "用哪台代理": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a proxy"
+          }
+        }
+      }
+    },
+    "没有代理也能用：照样能看到谁在联网，也能拦截。以后在「代理」页随时可加。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A proxy is optional. You can still see who's online and block apps. Add one later in Proxies."
+          }
+        }
+      }
+    },
+    "正在找这台 Mac 上的代理…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Looking for proxies on this Mac…"
+          }
+        }
+      }
+    },
+    "在这台 Mac 上找到的": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Found on this Mac"
+          }
+        }
+      }
+    },
+    "系统代理设置": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "System proxy settings"
+          }
+        }
+      }
+    },
+    "使用": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use"
+          }
+        }
+      }
+    },
+    "或者粘贴一个地址": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Or paste an address"
+          }
+        }
+      }
+    },
+    "粘贴代理地址": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paste a proxy address"
+          }
+        }
+      }
+    },
+    "逐项填写…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter Details…"
+          }
+        }
+      }
+    },
+    "没单独设置的应用": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apps without their own rule"
+          }
+        }
+      }
+    },
+    "默认走代理": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use the proxy"
+          }
+        }
+      }
+    },
+    "再把个别应用设成直连": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Then set a few apps to direct"
+          }
+        }
+      }
+    },
+    "只让你选的应用走代理": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Only the apps you pick use the proxy"
+          }
+        }
+      }
+    },
+    "只记录它连了哪里，不经手数据，所以没有时长和流量。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Only the destination is recorded. approute doesn't handle the data, so there's no duration or traffic."
+          }
+        }
+      }
+    },
+    "无响应": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No reply"
+          }
+        }
+      }
+    },
+    "数据已经交给代理，但到断开都没收到回复。代理可能连不到这个目标。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Data was handed to the proxy, but nothing came back before it closed. The proxy may not reach this destination."
+          }
+        }
+      }
+    },
+    "连接中": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connecting"
+          }
+        }
+      }
+    },
+    "已超过 1 秒还没连上。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not connected after more than 1 second."
+          }
+        }
+      }
+    },
+    "连不上代理": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proxy down"
+          }
+        }
+      }
+    },
+    "代理没接受": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proxy refused"
+          }
+        }
+      }
+    },
+    "代理连不到": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unreachable"
+          }
+        }
+      }
+    },
+    "连不上目标": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Can't connect"
+          }
+        }
+      }
+    },
+    "中途断开": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Interrupted"
+          }
+        }
+      }
+    },
+    "连不上代理 %@：%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Can't connect to proxy %@: %@"
+          }
+        }
+      }
+    },
+    "代理 %@ 没接受连接：%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proxy %@ didn't accept the connection: %@"
+          }
+        }
+      }
+    },
+    "代理 %@ 正常，但它连不到目标：%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proxy %@ works but can't reach the destination: %@"
+          }
+        }
+      }
+    },
+    "直连目标失败：%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Direct connection failed: %@"
+          }
+        }
+      }
+    },
+    "传输中途断开：%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connection dropped mid-transfer: %@"
+          }
+        }
+      }
+    },
+    "对方拒绝，代理可能没启动或端口不对": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "refused. The proxy may not be running, or the port is wrong"
+          }
+        }
+      }
+    },
+    "对方拒绝连接": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "connection refused"
+          }
+        }
+      }
+    },
+    "等待超时": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "timed out"
+          }
+        }
+      }
+    },
+    "网络不可达": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "network unreachable"
+          }
+        }
+      }
+    },
+    "域名解析失败": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "domain lookup failed"
+          }
+        }
+      }
+    },
+    "用户名或密码不对，或缺少认证": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "wrong or missing user name and password"
+          }
+        }
+      }
+    },
+    "请求被拒": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "request rejected"
+          }
+        }
+      }
+    },
+    "应答看不懂，代理类型可能选错了": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "unexpected reply. The proxy type may be wrong"
+          }
+        }
+      }
+    },
+    "对方强行断开": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "reset by the other side"
+          }
+        }
+      }
+    },
+    "对方提前关闭": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "closed early by the other side"
+          }
+        }
+      }
+    },
+    "未知原因": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "unknown reason"
+          }
+        }
+      }
+    },
+    "开始于 %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Started at %@"
+          }
+        }
+      }
+    },
+    "先断开的一边": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Closed first by"
+          }
+        }
+      }
+    },
+    "对方": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Other side"
+          }
+        }
+      }
+    },
+    "命中的规则已删除": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The matching rule was deleted"
+          }
+        }
+      }
+    },
+    "这个应用的单独设置": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This app's own setting"
+          }
+        }
+      }
+    },
+    "UDP 设置：拦截，让应用改用 TCP 走代理": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "UDP setting: blocked so the app uses TCP through the proxy"
+          }
+        }
+      }
+    },
+    "自动 · 局域网地址": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatic · Local network"
+          }
+        }
+      }
+    },
+    "自动 · Apple 签名服务": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatic · Apple signing service"
+          }
+        }
+      }
+    },
+    "自动 · 本地代理程序": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatic · Local proxy app"
+          }
+        }
+      }
+    },
+    "随时能从菜单栏停止接管，停止或退出后全部恢复直连。代理连不上时，走代理的连接会断开并说明原因，不会偷偷改成直连。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop it any time from the menu bar. Once stopped or quit, everything connects directly. If a proxy is down, its connections drop with a reason and never quietly go direct."
+          }
+        }
+      }
+    },
+    "直连未生效": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not direct"
+          }
+        }
+      }
+    },
+    "走错代理": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wrong proxy"
+          }
+        }
+      }
+    },
+    "实际经过了 %@，不是 approute 安排的路线。通常是系统设置里的代理。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It actually went through %@, not the route approute set. Usually that's the proxy in System Settings."
+          }
+        }
+      }
+    },
+    "连接是通的，但对方没有给出内容（HTTP %lld）。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The connection works, but the other side didn't return the content (HTTP %lld)."
+          }
+        }
+      }
+    },
+    "流量过程": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Traffic path"
+          }
+        }
+      }
+    },
+    "%lld 毫秒": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld ms"
+          }
+        }
+      }
+    },
+    "%@ 秒": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ s"
+          }
+        }
+      }
+    },
+    "连上用的时间": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Time to connect"
+          }
+        }
+      }
+    },
+    "按规则拦截": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blocked by rule"
+          }
+        }
+      }
+    },
+    "发起连接，%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opened the connection, %@"
+          }
+        }
+      }
+    },
+    "依据没有记录": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reason not recorded"
+          }
+        }
+      }
+    },
+    "系统代理，不该经过这里": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "System proxy. It shouldn't go through here"
+          }
+        }
+      }
+    },
+    "%@ 代理": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ proxy"
+          }
+        }
+      }
+    },
+    "由系统直接连接": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connected directly by the system"
+          }
+        }
+      }
+    },
+    "回复用了 %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Replied in %@"
+          }
+        }
+      }
+    },
+    "已收到回复": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reply received"
+          }
+        }
+      }
+    },
+    "连上了，还没有回复": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connected, no reply yet"
+          }
+        }
+      }
+    },
+    "没有连上": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not connected"
+          }
+        }
+      }
+    },
+    "没有收到回复": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No reply received"
+          }
+        }
+      }
+    },
+    "不确定有没有到达": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not sure it got there"
+          }
+        }
+      }
+    },
+    "正在连接": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connecting"
+          }
+        }
+      }
+    },
+    "没有发出任何数据": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing was sent"
+          }
+        }
+      }
+    },
+    "没有到达": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not reached"
+          }
+        }
+      }
+    },
+    "现在会走代理，回应用里再试一次": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Now uses the proxy. Try again in the app"
+          }
+        }
+      }
+    },
+    "现在会直连，回应用里再试一次": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Now connects directly. Try again in the app"
+          }
+        }
+      }
+    },
+    "让 %@ 走代理": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use proxy for %@"
+          }
+        }
+      }
+    },
+    "让 %@ 直连": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connect %@ directly"
+          }
+        }
+      }
+    },
+    "加一条置顶规则，立即生效；可以在「规则」页改回来": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adds a rule at the top, effective right away. You can change it back in Rules."
+          }
+        }
+      }
+    },
+    "查看代理": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show proxies"
+          }
+        }
+      }
+    },
+    "连接只用了 %lld 毫秒，回复却等了 %@：慢在对方，或代理到对方这一段。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connecting took only %lld ms, but the reply took %@. The other side is slow, or the stretch from the proxy to it."
+          }
+        }
+      }
+    },
+    "连接只用了 %lld 毫秒，回复却等了 %@：慢在对方。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connecting took only %lld ms, but the reply took %@. The other side is slow."
+          }
+        }
+      }
+    },
+    "实际地址": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actual address"
+          }
+        }
+      }
+    },
+    "应用标识": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App ID"
+          }
+        }
+      }
+    },
+    "所有应用": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All apps"
+          }
+        }
+      }
+    },
+    "规则：%@ · %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rule: %@ · %@"
+          }
+        }
+      }
+    },
+    "规则：%@ · %@ · %@ 端口": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rule: %@ · %@ · port %@"
+          }
+        }
+      }
+    },
+    "连过的目标": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Destinations"
+          }
+        }
+      }
+    },
+    "最近 24 小时没有记录到连接": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No connections in the last 24 hours"
+          }
+        }
+      }
+    },
+    "%lld 个目标没连成。%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%#@n@ didn't connect. %2$@"
+          },
+          "substitutions": {
+            "n": {
+              "argNum": 1,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "one": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg destination"
+                    }
+                  },
+                  "other": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg destinations"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "查看最近一次的流量过程": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show the latest traffic path"
+          }
+        }
+      }
+    },
+    "不统计流量": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Traffic not measured"
+          }
+        }
+      }
+    },
+    "排查这个应用": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Troubleshoot this app"
+          }
+        }
+      }
+    },
+    "正在记录。现在回到 %@，把出问题的操作再做一遍。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recording. Go back to %@ and repeat what failed."
+          }
+        }
+      }
+    },
+    "做完了，看结果": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done, show result"
+          }
+        }
+      }
+    },
+    "再记录一次": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Record again"
+          }
+        }
+      }
+    },
+    "另有 %lld 个目标被规则拦截，也可能是原因：%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%#@n@ blocked by your rules, which may also be the cause: %2$@"
+          },
+          "substitutions": {
+            "n": {
+              "argNum": 1,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "one": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg more destination is"
+                    }
+                  },
+                  "other": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg more destinations are"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "没有记录到它的连接。出错的可能是它的辅助程序，看看「活动」里同一时间还有谁在联网。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No connections from it were recorded. A helper program may be the one failing. Check Activity for what else was online at that time."
+          }
+        }
+      }
+    },
+    "记录期间 %lld 个目标都连通了。如果仍然报错，问题多半不在走法上。": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld destination connected while recording. If the app still fails, the route is probably not the cause."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "All %lld destinations connected while recording. If the app still fails, the route is probably not the cause."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "没有回应": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No answer"
+          }
+        }
+      }
+    },
+    "不通": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed"
+          }
+        }
+      }
+    },
+    "回了 %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Replied %@"
+          }
+        }
+      }
+    },
+    "通，%lld 毫秒": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK, %lld ms"
+          }
+        }
+      }
+    },
+    "能连上": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connects"
+          }
+        }
+      }
+    },
+    "点一个应用看它连了哪里，右键改走法": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Click an app to see where it connects. Right-click to change its route."
+          }
+        }
+      }
+    },
+    "问题": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Problems"
+          }
+        }
+      }
+    },
+    "正在记录 %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recording %@"
+          }
+        }
+      }
+    },
+    "结束": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop"
+          }
+        }
+      }
+    },
+    "%lld 个目标没按规则走。%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%#@n@ didn't follow the rule. %2$@"
+          },
+          "substitutions": {
+            "n": {
+              "argNum": 1,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "one": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg destination"
+                    }
+                  },
+                  "other": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg destinations"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld 个目标有问题": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld problem"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld problems"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "没有可用代理": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No usable proxy"
+          }
+        }
+      }
+    },
+    "规则要走代理，但还没有可用的代理。连接已断开，没有改成直连。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The rule needs a proxy, but none is available. The connection was closed, not sent directly."
+          }
+        }
+      }
+    },
+    "引擎异常": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Engine problem"
+          }
+        }
+      }
+    },
+    "规则仍然有效，不会改成直连，所以部分应用可能连不上。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your rules still apply and nothing falls back to a direct connection, so some apps may not connect."
+          }
+        }
+      }
+    },
+    "按规则要走代理的连接都会断开，不会改成直连。请在「代理」页添加或选中一台。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connections that should use a proxy are closed, never sent directly. Add or choose one in Proxies."
+          }
+        }
+      }
+    },
+    "引擎出错，部分应用可能连不上。规则仍然有效，没有改成直连。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The engine reported an error, so some apps may not connect. Your rules still apply. Nothing was switched to direct."
+          }
+        }
+      }
+    },
+    "有 %lld 条规则和 %lld 条连接在用它。删除后这些规则会改用当前选中的代理；没有的话，连接会断开，不会改成直连。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rules using it: %lld. Connections: %lld. After deletion those rules use the active proxy. If there is none, connections are closed, never sent directly."
+          }
+        }
+      }
+    },
+    "没有可用代理，走代理的连接会断开": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No usable proxy. Connections that need one are closed"
+          }
+        }
+      }
+    },
+    "当前速率：↑ 发出，↓ 收到": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Current speed: ↑ sent, ↓ received"
+          }
+        }
+      }
+    },
+    "今天": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today"
+          }
+        }
+      }
+    },
+    "本月": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This Month"
+          }
+        }
+      }
+    },
+    "累计": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All Time"
+          }
+        }
+      }
+    },
+    "总计": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total"
+          }
+        }
+      }
+    },
+    "其中走代理": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Via proxy"
+          }
+        }
+      }
+    },
+    "上传": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uploaded"
+          }
+        }
+      }
+    },
+    "下载": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Downloaded"
+          }
+        }
+      }
+    },
+    "今天 %@ · 代理 %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today %@ · Proxy %@"
+          }
+        }
+      }
+    },
+    "从 %@ 开始记录": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recorded since %@"
+          }
+        }
+      }
+    },
+    "approute 转发的流量；放行的本地代理进程不统计": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Traffic forwarded by approute. Bypassed local proxy apps aren't counted."
+          }
+        }
+      }
+    },
+    "今天经 approute 转发的上传加下载，明细在「应用」页": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sent plus received through approute today. Details are in Apps."
+          }
+        }
+      }
+    },
+    "今天发送最多的应用": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Top senders today"
+          }
+        }
+      }
+    },
+    "复制并修改…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duplicate and Edit…"
+          }
+        }
+      }
+    },
+    "复制并修改": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duplicate and Edit"
+          }
+        }
+      }
+    },
+    "复制并修改（⌘D）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duplicate and edit (⌘D)"
+          }
+        }
+      }
+    },
+    "复制规则": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duplicate Rule"
+          }
+        }
+      }
+    },
+    "改应用、目标或端口后就能添加。新规则排在最上面，原来那条不变。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Change the app, destination or port to add it. The new rule goes on top; the original stays as is."
+          }
+        }
+      }
+    },
+    "开启无痕？": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn on Incognito?"
+          }
+        }
+      }
+    },
+    "开启后，连接只显示在屏幕上，不写进磁盘，关闭无痕或退出后就没了。规则和代理照常工作。\n要不要顺便删掉以前的记录？包括连接、事件、各应用的流量和抓包文件，删除后不能恢复。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connections are shown on screen only and never written to disk. They're gone when you turn Incognito off or quit. Rules and proxies keep working.\nDelete earlier records too? This covers connections, events, per-app traffic and packet captures, and can't be undone."
+          }
+        }
+      }
+    },
+    "只开启": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn On"
+          }
+        }
+      }
+    },
+    "开启并删除以前的记录": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn On and Delete Earlier Records"
+          }
+        }
+      }
+    },
+    "删除以前的记录？": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete earlier records?"
+          }
+        }
+      }
+    },
+    "连接、事件、各应用的流量和抓包文件都会删除，不能恢复。规则、代理和流量总数保留。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connections, events, per-app traffic and packet captures will be deleted. This can't be undone. Rules, proxies and traffic totals are kept."
+          }
+        }
+      }
+    },
+    "连接只显示在屏幕上，不写进磁盘": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connections are shown on screen only and never written to disk."
+          }
+        }
+      }
+    },
+    "无痕": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Incognito"
+          }
+        }
+      }
+    },
+    "今天发送最多的应用（无痕前）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Top senders today (before Incognito)"
+          }
+        }
+      }
+    },
+    "无痕中，新的流量只计入总数，不计到应用": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Incognito is on. New traffic counts toward the total only, not this app."
+          }
+        }
+      }
+    },
+    "无痕中，不记录新事件": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Incognito is on. New events aren't recorded."
+          }
+        }
+      }
+    },
+    "记录": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Records"
+          }
+        }
+      }
+    },
+    "连接只显示在屏幕上，不写进磁盘，关闭无痕或退出后就没了。流量只累计总数。规则和代理照常工作。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connections are shown on screen only and are gone when you turn this off or quit. Only traffic totals are kept. Rules and proxies keep working."
+          }
+        }
+      }
+    },
+    "删除以前的记录": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete Earlier Records"
+          }
+        }
+      }
+    },
+    "连接、事件、各应用的流量和抓包文件": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connections, events, per-app traffic and packet captures"
+          }
+        }
+      }
+    },
+    "没能开启：%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't turn on: %@"
+          }
+        }
+      }
+    },
+    "权限": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permissions"
+          }
+        }
+      }
+    },
+    "只能看": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View only"
+          }
+        }
+      }
+    },
+    "可以建议规则": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Can suggest rules"
+          }
+        }
+      }
+    },
+    "能做什么": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What it can do"
+          }
+        }
+      }
+    },
+    "建议的规则会显示在主窗口顶部，你点「添加」才生效。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suggested rules appear at the top of the main window and take effect only when you click Add."
+          }
+        }
+      }
+    },
+    "让它看到完整的目标地址": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show it full destination addresses"
+          }
+        }
+      }
+    },
+    "无痕中，始终只给主域名。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Incognito is on, so it only ever gets the main domain."
+          }
+        }
+      }
+    },
+    "关闭时只给主域名，例如 *.example.com；IP 只说是 IPv4 还是 IPv6。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When off, it only gets the main domain, such as *.example.com. For IPs it's only told IPv4 or IPv6."
+          }
+        }
+      }
+    },
+    "已复制": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copied"
+          }
+        }
+      }
+    },
+    "最近问过什么": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recent requests"
+          }
+        }
+      }
+    },
+    "还没有 AI 助手接进来": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No AI assistant has connected yet"
+          }
+        }
+      }
+    },
+    "已接入：%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connected: %@"
+          }
+        }
+      }
+    },
+    "没成功": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed"
+          }
+        }
+      }
+    },
+    "看了运行状态": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Checked status"
+          }
+        }
+      }
+    },
+    "看了哪些应用没连上": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Listed apps that can't connect"
+          }
+        }
+      }
+    },
+    "查了": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Looked into"
+          }
+        }
+      }
+    },
+    "看了规则": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viewed rules"
+          }
+        }
+      }
+    },
+    "建议了一条规则": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suggested a rule"
+          }
+        }
+      }
+    },
+    "看了建议的结果": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Checked a suggestion's result"
+          }
+        }
+      }
+    },
+    "想用没有的功能": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tried an unavailable feature"
+          }
+        }
+      }
+    },
+    "%@ 连 %@ 直连": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ to %2$@: direct"
+          }
+        }
+      }
+    },
+    "%@ 连 %@ 走代理": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ to %2$@: via proxy"
+          }
+        }
+      }
+    },
+    "%@ 建议加规则：%@\n它的理由：%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ suggests a rule: %2$@\nIts reason: %3$@"
+          }
+        }
+      }
+    },
+    "拒绝": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Decline"
+          }
+        }
+      }
+    },
+    "AI 助手建议加一条规则，点这里查看": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An AI assistant suggests a rule"
+          }
+        }
+      }
+    },
+    "把 AppRoute 移到「应用程序」": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Move AppRoute to Applications"
+          }
+        }
+      }
+    },
+    "系统只允许「应用程序」文件夹里的应用安装网络扩展。在这里打开，无法接管流量。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS only lets apps in the Applications folder install a network extension. Opened from here, AppRoute can’t manage traffic."
+          }
+        }
+      }
+    },
+    "移动并重新打开": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Move and Reopen"
+          }
+        }
+      }
+    },
+    "暂不移动": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not Now"
+          }
+        }
+      }
+    },
+    "没能移到「应用程序」": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t Move to Applications"
+          }
+        }
+      }
+    },
+    "请退出 AppRoute，在访达里把它拖进「应用程序」，再从那里打开。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quit AppRoute, drag it into Applications in Finder, then open it from there."
+          }
+        }
+      }
+    },
+    "扩展装不上": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Extension can’t be installed"
+          }
+        }
+      }
+    },
+    "移到应用程序": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Move to Applications"
+          }
+        }
+      }
+    },
+    "复制提示词": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy Prompt"
+          }
+        }
+      }
+    },
+    "把这段话发给你的 AI": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send this to your AI"
+          }
+        }
+      }
+    },
+    "Codex、Claude Code、Cursor 等都行。它会自己接入，再开始排查。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Works with Codex, Claude Code, Cursor and others. It connects itself, then starts troubleshooting."
+          }
+        }
+      }
+    },
+    "让 AI 通过 MCP 排查网络问题": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Let AI troubleshoot network problems over MCP"
+          }
+        }
+      }
+    },
+    "approute 打开时，AI 可以查看哪些应用没连上、断在哪一步，再告诉你怎么处理。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "While approute is open, AI can see which apps failed to connect and at which step, then tell you what to do."
+          }
+        }
+      }
+    },
+    "无痕已开启：连接只显示在屏幕上，不写进磁盘。点一下关闭。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Incognito is on. Connections are shown on screen only and never written to disk. Click to turn off."
+          }
+        }
+      }
+    },
+    "开启无痕：连接只显示在屏幕上，不写进磁盘": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn on Incognito. Connections are shown on screen only and never written to disk."
+          }
+        }
+      }
+    },
+    "还原": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revert"
+          }
+        }
+      }
+    },
+    "应用更改": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apply"
+          }
+        }
+      }
+    },
+    "将使用": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next"
+          }
+        }
+      }
+    },
+    "还没应用，现在用的是「%@」。应用后只影响新连接。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not applied yet. Still using “%@”. Applying affects new connections only."
+          }
+        }
+      }
+    },
+    "帮我排查这台 Mac 上应用连不上网的问题。我在用 approute，它按我的规则决定每个应用直连、走代理还是拦截，并提供了本机 MCP 服务。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Help me find out why apps on this Mac can't connect. I use approute, which decides per app, by my rules, whether traffic goes direct, through a proxy or gets blocked. It provides a local MCP server."
+          }
+        }
+      }
+    },
+    "帮我分析 approute 里的一条连接。approute 是这台 Mac 上的应用，按我的规则决定每个应用直连、走代理还是拦截，并提供了本机 MCP 服务。\n这条连接来自 %@，编号是 %@。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analyze one connection in approute for me. approute is an app on this Mac that decides per app, by my rules, whether traffic goes direct, through a proxy or gets blocked. It provides a local MCP server.\nThe connection is from %1$@ and its record ID is %2$@."
+          }
+        }
+      }
+    },
+    "它看不到：连接日志、流量、连接正常的目标（你用「MCP 分析」选中的除外）、代理地址和密码。它不能：改或删你的规则、换代理、停止接管。它看到的内容会发给对应的 AI 服务。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It can't see your connection log, traffic, destinations that work (except one you pick with “Ask AI”), or proxy addresses and passwords. It can't edit or delete your rules, change proxies or stop approute. What it does see is sent to that AI service."
+          }
+        }
+      }
+    },
+    "看了你选的一条连接": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Looked at the connection you picked"
+          }
+        }
+      }
+    },
+    "MCP 分析": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ask AI"
+          }
+        }
+      }
+    },
+    "复制提示词，发给你的 AI，让它通过 MCP 分析这条连接": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy a prompt for your AI to analyze this connection over MCP"
+          }
+        }
+      }
+    },
+    "MCP 还没开。点一下打开「设置 → MCP」，再打开「让 AI 通过 MCP 排查网络问题」": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MCP is off. Click to open Settings → MCP, then turn on “Let AI troubleshoot network problems over MCP”."
+          }
+        }
+      }
+    },
+    "帮我排查 approute 里的一个应用。approute 装在这台 Mac 上，按我的规则决定每个应用直连、走代理还是拦截，并提供了本机 MCP 服务。\n要排查的应用是 %@，标识是 %@。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Troubleshoot one app in approute for me. approute runs on this Mac and decides per app, by my rules, whether traffic goes direct, through a proxy or gets blocked. It provides a local MCP server.\nThe app is %1$@ and its identifier is %2$@."
+          }
+        }
+      }
+    },
+    "复制提示词，发给你的 AI，让它通过 MCP 排查这个应用": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy a prompt for your AI to troubleshoot this app over MCP"
+          }
+        }
+      }
+    },
+    "二、排查（按顺序，不要跳步）\n1. get_status：先看 approute 自己是否正常。\n2. diagnose_connection：用上面的编号，看这条连接当时的情况。\n3. check_target：用返回的 target_id，由它按固定顺序查：本机网络、approute、DNS、代理、目标、应用。前一步不过就停。它只走规则指定的那条路，不会让该走代理的流量直连。\n提示编号失效时，请我在「活动」里选中这条连接，再点一次「MCP 分析」。\n\n三、告诉我结果\n按这四项回答，用简单的话：\n- 结论：照 check_target 给的结论说，没问题就直接说没问题。\n- 依据：查了哪几步，断在哪一步。\n- 我要做什么：照它给的下一步说。\n- 还不确定什么：没查到的、没试的，直接说不确定，不要猜。\n只有结论是「直连不行、走代理行」时才可以建议加规则：有权限用 propose_rule，由我点「添加」；没有权限就告诉我在「规则」页怎么加。\n不要绕过我的代理：不要自己用 curl、dig、ping 或浏览器去连、去解析这些目标，不要建议改成直连，也不要为了测试关掉 approute 或改系统代理。\n不要让我粘贴日志。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2. Troubleshoot (in this order, without skipping)\n1. get_status: check that approute itself is working.\n2. diagnose_connection: use the record ID above to see what happened to this connection.\n3. check_target: use the returned target_id. It checks in a fixed order: this Mac's network, approute, DNS, proxy, target, app, and stops at the first failure. It only uses the route my rules assign, so traffic meant for the proxy never goes direct.\nIf the record ID is no longer valid, ask me to select the connection in Activity and click “Ask AI” again.\n\n3. Tell me the result\nAnswer in these four parts, in plain words:\n- Conclusion: use the verdict from check_target. If nothing is wrong, just say so.\n- Evidence: which steps were checked and where it stopped.\n- What I should do: use the next step it gives.\n- What is still uncertain: say plainly what wasn't checked. Don't guess.\nOnly suggest a rule when the verdict is that direct fails and the proxy works: use propose_rule when permitted, and I'll click Add. Without permission, tell me what to add in the Rules tab.\nDon't bypass my proxy: don't connect to or resolve these destinations yourself with curl, dig, ping or a browser, don't suggest going direct, and don't quit approute or change the system proxy to test.\nDon't ask me to paste logs."
+          }
+        }
+      }
+    },
+    "一、接入\n如果你已经有 approute 的工具（例如 get_status），直接看第二步。否则按你自己是哪种工具，选一种接入：\n\nCodex：\n%@\n\nClaude Code：\n%@\n\n其他工具，加到 MCP 配置里：\n%@\n\n接入后通常要新开会话才能看到工具。如果现在还看不到，就在终端里直接调用，每行一条 JSON-RPC，换掉最后一条就能调用别的工具（check_target 要把 sleep 改成 50）：\n%@\n\n连不上时，请我确认 approute 已经打开，并且「设置 → MCP」里的开关是开的。如果是你的沙盒不允许访问这个文件，请向我申请权限。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1. Connect\nIf you already have approute's tools (such as get_status), skip to step 2. Otherwise connect in the way that fits the tool you are:\n\nCodex:\n%1$@\n\nClaude Code:\n%2$@\n\nOther tools, add this to the MCP config:\n%3$@\n\nThe tools usually appear only in a new session. If you can't see them yet, call them from the terminal instead, one JSON-RPC message per line. Replace the last message to call another tool (for check_target, change sleep to 50):\n%4$@\n\nIf you can't connect, ask me to check that approute is open and the switch in Settings → MCP is on. If your sandbox blocks access to this file, ask me for permission."
+          }
+        }
+      }
+    },
+    "按固定步骤查了一个目标": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ran the fixed checks on a target"
+          }
+        }
+      }
+    },
+    "安装失败：%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Install failed: %@"
+          }
+        }
+      }
+    },
+    "粘贴许可证密钥": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paste license key"
+          }
+        }
+      }
+    },
+    "购买后从确认邮件或客户门户复制许可证密钥，粘贴到上面激活。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "After purchase, copy the license key from the confirmation email or customer portal and paste it above to activate."
+          }
+        }
+      }
+    },
+    "许可证密钥无效：请核对是否从确认邮件完整复制。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Invalid license key. Check that you copied all of it from the confirmation email."
+          }
+        }
+      }
+    },
+    "只显示还在进行的连接，隐藏已关闭和失败的": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show only open connections, hiding closed and failed ones"
+          }
+        }
+      }
+    },
+    "清空这里显示的连接记录，不影响规则和流量统计": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear the connections shown here. Rules and traffic totals aren't affected."
+          }
+        }
+      }
+    },
+    "走代理的连接都用「使用中」的那台。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All proxied connections use the active proxy."
+          }
+        }
+      }
+    },
+    "每条新连接在选中的代理之间轮流，分摊流量。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New connections rotate among the selected proxies to spread the load."
+          }
+        }
+      }
+    },
+    "代理是 SOCKS5 且支持 UDP 时走它，否则仍然拦截。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uses the proxy if it is SOCKS5 with UDP support. Otherwise still blocked."
+          }
+        }
+      }
+    },
+    "二、排查（按顺序，不要跳步）\n1. get_status：先看 approute 自己是否正常。\n2. list_problem_apps：看哪些应用没连上。如果不确定我说的是哪个，先问我。\n3. diagnose_app：看这个应用有哪些目标没连上。没有记录就请我重现一次。\n4. check_target：同样原因的目标挑一个，由它按固定顺序查：本机网络、approute、DNS、代理、目标、应用。前一步不过就停。它只走规则指定的那条路，不会让该走代理的流量直连。\n\n三、告诉我结果\n按这四项回答，用简单的话：\n- 结论：照 check_target 给的结论说，没问题就直接说没问题。\n- 依据：查了哪几步，断在哪一步。\n- 我要做什么：照它给的下一步说。\n- 还不确定什么：没查到的、没试的，直接说不确定，不要猜。\n只有结论是「直连不行、走代理行」时才可以建议加规则：有权限用 propose_rule，由我点「添加」；没有权限就告诉我在「规则」页怎么加。\nUDP 被设置拦下时，网页一般会自动改用 TCP，不用管；如果是语音、视频通话或游戏有问题，告诉我去「设置 → 网络」看 UDP 选项，并说明「直连」会绕过代理。\n不要绕过我的代理：不要自己用 curl、dig、ping 或浏览器去连、去解析这些目标，不要建议改成直连，也不要为了测试关掉 approute 或改系统代理。\n不要让我粘贴日志。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2. Troubleshoot (in this order, without skipping)\n1. get_status: check that approute itself is working.\n2. list_problem_apps: see which apps failed to connect. If you aren't sure which one I mean, ask me first.\n3. diagnose_app: see which destinations of the app failed. If there is no record, ask me to reproduce the problem.\n4. check_target: pick one target per cause. It checks in a fixed order: this Mac's network, approute, DNS, proxy, target, app, and stops at the first failure. It only uses the route my rules assign, so traffic meant for the proxy never goes direct.\n\n3. Tell me the result\nAnswer in these four parts, in plain words:\n- Conclusion: use the verdict from check_target. If nothing is wrong, just say so.\n- Evidence: which steps were checked and where it stopped.\n- What I should do: use the next step it gives.\n- What is still uncertain: say plainly what wasn't checked. Don't guess.\nOnly suggest a rule when the verdict is that direct fails and the proxy works: use propose_rule when permitted, and I'll click Add. Without permission, tell me what to add in the Rules tab.\nWhen UDP is blocked by the setting, websites usually switch to TCP by themselves, so ignore it. If voice or video calls or games have trouble, point me to the UDP option in Settings → Network, and mention that allowing direct UDP bypasses the proxy.\nDon't bypass my proxy: don't connect to or resolve these destinations yourself with curl, dig, ping or a browser, don't suggest going direct, and don't quit approute or change the system proxy to test.\nDon't ask me to paste logs."
+          }
+        }
+      }
+    },
+    "二、排查（按顺序，不要跳步）\n1. get_status：先看 approute 自己是否正常。\n2. diagnose_app：用上面的标识，看它有哪些目标没连上。\n3. check_target：同样原因的目标挑一个，由它按固定顺序查：本机网络、approute、DNS、代理、目标、应用。前一步不过就停。它只走规则指定的那条路，不会让该走代理的流量直连。\n没有记录时，请我打开这个应用、把出问题的操作再做一遍，然后重新查。\n\n三、告诉我结果\n按这四项回答，用简单的话：\n- 结论：照 check_target 给的结论说，没问题就直接说没问题。\n- 依据：查了哪几步，断在哪一步。\n- 我要做什么：照它给的下一步说。\n- 还不确定什么：没查到的、没试的，直接说不确定，不要猜。\n只有结论是「直连不行、走代理行」时才可以建议加规则：有权限用 propose_rule，由我点「添加」；没有权限就告诉我在「规则」页怎么加。\nUDP 被设置拦下时，网页一般会自动改用 TCP，不用管；如果是语音、视频通话或游戏有问题，告诉我去「设置 → 网络」看 UDP 选项，并说明「直连」会绕过代理。\n不要绕过我的代理：不要自己用 curl、dig、ping 或浏览器去连、去解析这些目标，不要建议改成直连，也不要为了测试关掉 approute 或改系统代理。\n不要让我粘贴日志。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2. Troubleshoot (in this order, without skipping)\n1. get_status: check that approute itself is working.\n2. diagnose_app: use the identifier above to see which of its destinations failed.\n3. check_target: pick one target per cause. It checks in a fixed order: this Mac's network, approute, DNS, proxy, target, app, and stops at the first failure. It only uses the route my rules assign, so traffic meant for the proxy never goes direct.\nIf there is no record, ask me to open the app and repeat what went wrong, then check again.\n\n3. Tell me the result\nAnswer in these four parts, in plain words:\n- Conclusion: use the verdict from check_target. If nothing is wrong, just say so.\n- Evidence: which steps were checked and where it stopped.\n- What I should do: use the next step it gives.\n- What is still uncertain: say plainly what wasn't checked. Don't guess.\nOnly suggest a rule when the verdict is that direct fails and the proxy works: use propose_rule when permitted, and I'll click Add. Without permission, tell me what to add in the Rules tab.\nWhen UDP is blocked by the setting, websites usually switch to TCP by themselves, so ignore it. If voice or video calls or games have trouble, point me to the UDP option in Settings → Network, and mention that allowing direct UDP bypasses the proxy.\nDon't bypass my proxy: don't connect to or resolve these destinations yourself with curl, dig, ping or a browser, don't suggest going direct, and don't quit approute or change the system proxy to test.\nDon't ask me to paste logs."
+          }
+        }
+      }
+    },
+    "部分应用走系统代理或环境变量，不经过 approute": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Some apps use the system proxy or environment variables and skip approute"
+          }
+        }
+      }
+    },
+    "直连的流量都由 approute 按应用接管": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "approute routes all direct traffic app by app"
+          }
+        }
+      }
+    },
+    "未设置。认系统代理的应用会直连，由 approute 接管": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not set. Apps that follow the system proxy connect directly, so approute can route them"
+          }
+        }
+      }
+    },
+    "启动时会扫描已安装的应用；右键一个应用，可以让它走代理、直连或拦截。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installed apps are scanned at launch. Right-click an app to use a proxy, connect directly or block it."
+          }
+        }
+      }
+    },
+    "系统扩展等你允许。在「登录项与扩展 → 网络扩展」里打开 approute，就会开始接管。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The system extension needs your approval. Turn on approute in Login Items & Extensions → Network Extensions to start routing."
+          }
+        }
+      }
+    },
+    "网络扩展已停用。在「登录项与扩展 → 网络扩展」里重新打开，会自动恢复接管。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The network extension is off. Turn it back on in Login Items & Extensions → Network Extensions and routing resumes by itself."
+          }
+        }
+      }
+    },
+    "新版本扩展要重启电脑才生效。现在仍由旧版本接管，可以继续用。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The new extension takes effect after you restart your Mac. Until then the previous version keeps working."
+          }
+        }
+      }
+    },
+    "另一个软件的虚拟网卡（%@）也在接管流量。如果是代理软件，请关掉它的 TUN 模式，只留本地端口给 approute 用，否则可能断网；普通 VPN 可以忽略。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Another app's virtual interface (%@) is also routing traffic. If it's a proxy app, turn off its TUN mode and let approute use its local port, or you may lose your connection. You can ignore a regular VPN."
+          }
+        }
+      }
+    },
+    "连不上网络扩展，规则送不进去，活动列表也收不到连接。常见于刚升级后，点「重启接管」通常能修好；反复出现请重启电脑。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Can't reach the network extension, so rules don't get through and Activity stays empty. Common right after an update. Restart Routing usually fixes it. If it keeps happening, restart your Mac."
+          }
+        }
+      }
+    },
+    "疑似转发环：%@ 连接过于密集。确认是代理程序的会自动直连（见 设置 → 网络），其他应用仍按你的规则走。若反复出现，请检查代理和规则有没有绕成圈。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Possible forwarding loop: %@ is connecting unusually often. Confirmed proxy apps connect directly (see Settings → Network); all other apps still follow your rules. If this continues, check your proxy and rules for a loop."
+          }
+        }
+      }
+    },
+    "tab.apps": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apps"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "应用"
+          }
+        }
+      }
+    },
+    "tab.proxies": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proxies"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "代理"
+          }
+        }
+      }
+    },
+    "window.proxies": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proxies"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "代理服务器"
+          }
+        }
+      }
+    },
+    "column.enabled": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "启用"
+          }
+        }
+      }
+    },
+    "记录你重做一遍出错操作时的连接，再按现在的规则试一次。该走代理的不会直连": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Records connections while you repeat what failed, then tests them by your current rules. Apps that should use a proxy never go direct"
+          }
+        }
+      }
+    },
+    "正在按现在的规则试一次…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testing by your current rules…"
+          }
+        }
+      }
+    },
+    "直连不通，走代理能通。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Direct fails, but the proxy works."
+          }
+        }
+      }
+    },
+    "代理用不了，所以要走代理的目标都不通。先检查代理。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The proxy isn't working, so nothing that needs it can connect. Check the proxy first."
+          }
+        }
+      }
+    },
+    "代理正常，但它连不到目标。可以换一台代理再试。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The proxy works but can't reach the destination. Try another proxy."
+          }
+        }
+      }
+    },
+    "直连不通，也没有代理能连到它。问题在对方或你的网络。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Direct fails, and no proxy could reach it either. The problem is the other side or your network."
+          }
+        }
+      }
+    },
+    "连得上，但对方返回了错误。可能要登录，或对方限制了来源地址。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It connects, but the other side returned an error. It may need a login, or restrict where you connect from."
+          }
+        }
+      }
+    },
+    "代理接受了连接，但没法确认对方有没有回应。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The proxy accepted the connection, but there's no way to tell whether the other side answered."
+          }
+        }
+      }
+    },
+    "按现在的规则能通。刚才的失败可能是暂时的，或出在对方。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It works by your current rules. The failure may have been temporary, or on the other side."
+          }
+        }
+      }
+    },
+    "规则已经变了，这次没有试。请再记录一次。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The rule has changed, so nothing was tested. Record again."
+          }
+        }
+      }
+    },
+    "扩展没有回应。它可能还是旧版本，重启接管后再试。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The extension didn't answer. It may still be the old version. Restart routing and try again."
+          }
+        }
+      }
+    },
+    "没有试": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not tested"
+          }
+        }
+      }
+    },
+    "SOCKS5 问候失败": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SOCKS5 greeting failed"
+          }
+        }
+      }
+    },
+    "代理要求认证，但未配账号": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "the proxy needs a user name and password"
+          }
+        }
+      }
+    },
+    "账号过长": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "the user name or password is too long"
+          }
+        }
+      }
+    },
+    "SOCKS5 认证被拒": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "wrong user name or password"
+          }
+        }
+      }
+    },
+    "SOCKS5 无可用认证方式": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "no supported SOCKS5 sign-in method"
+          }
+        }
+      }
+    },
+    "SOCKS5 CONNECT 被拒，代码 %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SOCKS5 refused to connect, code %lld"
+          }
+        }
+      }
+    },
+    "SOCKS5 回复 ATYP 未知": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "unexpected SOCKS5 reply"
+          }
+        }
+      }
+    },
+    "连接超时 / 被取消": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "timed out"
+          }
+        }
+      }
+    },
+    "连接提前关闭": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "closed early"
+          }
+        }
+      }
+    },
+    "响应非文本": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "unexpected reply"
+          }
+        }
+      }
+    },
+    "按应用或主机过滤": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filter by app or host"
+          }
+        }
+      }
+    },
+    "切换语言会重新打开 approute。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "approute reopens when you change the language."
+          }
+        }
+      }
+    },
+    "回了 %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Replied %lld"
+          }
+        }
+      }
+    },
+    "action.proxy": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proxy"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "走代理"
+          }
+        }
+      }
+    },
+    "代理连不上": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proxy unreachable"
+          }
+        }
+      }
+    },
+    "代理没有回应": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proxy not responding"
+          }
+        }
+      }
+    },
+    "%@ 没有回应。走代理的连接都会断开，不会改成直连。代理恢复后这里会自动变回正常。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ isn't answering. Connections that use the proxy are closed, not sent directly. This clears by itself once the proxy is back."
+          }
+        }
+      }
+    },
+    "代理连得上，但最近经它出去的连接都没有收到回应，可能是它的节点断了。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The proxy is reachable, but nothing sent through it lately got a reply. Its server may be down."
+          }
+        }
+      }
+    },
+    "%@ 副本": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ copy"
+          }
+        }
+      }
+    },
+    "%@ 的密码不在这台 Mac 上": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The password for %@ isn’t on this Mac"
+          }
+        }
+      }
+    },
+    "%@ 的规则指向已经删除的代理": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The rule for %@ points to a proxy that was deleted"
+          }
+        }
+      }
+    },
+    "%@ 能连上，%lld 毫秒": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ answers, %2$lld ms"
+          }
+        }
+      }
+    },
+    "%@ 连不上": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Can’t reach %@"
+          }
+        }
+      }
+    },
+    "%@ 连不上。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Can’t reach %@. "
+          }
+        }
+      }
+    },
+    "%lld 个问题": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld problem"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld problems"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld 条": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
+          }
+        }
+      }
+    },
+    "%lld 条规则被更靠前的挡住，不会生效": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld rule is covered by an earlier one and never applies"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld rules are covered by earlier ones and never apply"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld 条规则都有效": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld rule, no problems"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "All %lld rules are fine"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld 条规则，%lld 台代理": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rules: %1$lld, proxies: %2$lld"
+          }
+        }
+      }
+    },
+    "AI 工具在发遥测": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An AI tool sends telemetry"
+          }
+        }
+      }
+    },
+    "AI 工具连了没见过的目标": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An AI tool contacts somewhere new"
+          }
+        }
+      }
+    },
+    "action 只能是 proxy、direct 或 block": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "action must be proxy, direct or block"
+          }
+        }
+      }
+    },
+    "host 只写域名，不要带 https://": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "host is just the domain, without https://"
+          }
+        }
+      }
+    },
+    "host 只能写一个域名或 IP": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "host takes one domain or IP"
+          }
+        }
+      }
+    },
+    "proxy 走代理，direct 直连，block 拦截": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "proxy, direct or block"
+          }
+        }
+      }
+    },
+    "rule.import.guide": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Convert my firewall or proxy rules to approute’s JSON format. Output only the JSON.\n\nExample:\n{example}\n\nFields:\n- app: code-signing identifier, e.g. com.google.Chrome; * means any app\n- includeLaunched: optional; true also covers every program this app starts, such as commands run in a terminal\n- host: one domain or IP; *.example.com covers subdomains but not example.com itself; * means everything\n- port: optional; 443 or 80-443\n- action: proxy, direct or block\n\nRequirements:\n- Rules are checked from top to bottom and the first match wins, so put narrower rules first.\n- “Deny” becomes block. “Allow” only means the app may connect. Don’t turn it into direct, which would bypass the proxy; skip it and tell me at the end.\n- To match a domain together with its subdomains, write two rules: example.com and *.example.com.\n- Split several domains or port ranges into several rules.\n- Rules for incoming connections, address ranges, or only TCP or UDP aren’t supported. Skip them and tell me at the end.\n\nMy rules:\n"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "把我的防火墙或代理规则转换成 approute 的 JSON 格式，只输出 JSON。\n\n格式示例：\n{example}\n\n字段：\n- app：应用标识，例如 com.google.Chrome；* 表示任意应用\n- includeLaunched：可以不写；true 表示连同这个应用启动的所有程序，例如终端里运行的命令\n- host：一个域名或 IP；*.example.com 只含子域名，不含 example.com；* 表示所有目标\n- port：可以不写；443 或 80-443\n- action：proxy 走代理，direct 直连，block 拦截\n\n要求：\n- 从上到下，首个命中生效，所以范围小的规则放前面。\n- “拒绝”转成 block。“允许”只表示放行，不要转成 direct，那会绕过代理；跳过它，并在最后告诉我。\n- 一个域名要连子域名一起匹配时，写成两条：example.com 和 *.example.com。\n- 多个域名或多段端口，拆成多条。\n- 入站、地址段、只限 TCP 或 UDP 的规则不支持，跳过，并在最后告诉我。\n\n我的规则：\n"
+          }
+        }
+      }
+    },
+    "上传量不寻常": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An app uploads unusually much"
+          }
+        }
+      }
+    },
+    "不导入 %lld 条": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not importing %lld"
+          }
+        }
+      }
+    },
+    "不支持地址段": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Address ranges aren’t supported"
+          }
+        }
+      }
+    },
+    "不是有效的 JSON，检查一下逗号、引号和括号。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This isn’t valid JSON. Check the commas, quotes and brackets."
+          }
+        }
+      }
+    },
+    "什么时候提醒": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remind me when"
+          }
+        }
+      }
+    },
+    "代理在运行，但连出去都没有回应。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The proxy is running, but nothing gets a reply. "
+          }
+        }
+      }
+    },
+    "代理改过": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "proxies edited"
+          }
+        }
+      }
+    },
+    "代理连不上或没有回应": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The proxy is down or not responding"
+          }
+        }
+      }
+    },
+    "代理链，%lld 台": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chain, %lld"
+          }
+        }
+      }
+    },
+    "会变成这样": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What changes"
+          }
+        }
+      }
+    },
+    "会导入 %lld 条": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importing %lld"
+          }
+        }
+      }
+    },
+    "允许…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow…"
+          }
+        }
+      }
+    },
+    "先把现在的改动存进「%@」": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save current changes to “%@” first"
+          }
+        }
+      }
+    },
+    "先把现在的配置存成「%@」": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save the current setup as “%@” first"
+          }
+        }
+      }
+    },
+    "先粘贴规则，或选一个文件。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paste your rules or choose a file first."
+          }
+        }
+      }
+    },
+    "先认识 7 天；同一个工具一天合并成一条。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Learns for 7 days first. One reminder per tool and day."
+          }
+        }
+      }
+    },
+    "写规则…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add Rule…"
+          }
+        }
+      }
+    },
+    "出口": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exit"
+          }
+        }
+      }
+    },
+    "出口改过": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "exit changed"
+          }
+        }
+      }
+    },
+    "删除「%@」？": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete “%@”?"
+          }
+        }
+      }
+    },
+    "加入别的 Mac 导出的档案，不会立刻载入": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add a profile exported on another Mac. It isn’t loaded right away."
+          }
+        }
+      }
+    },
+    "包含代理地址、用户名和规则，不含密码。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contains proxy addresses, user names and rules. No passwords."
+          }
+        }
+      }
+    },
+    "包含格式和转换要求，和你的规则一起发给 AI": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Includes the format and conversion rules. Send it to an AI together with your rules."
+          }
+        }
+      }
+    },
+    "单台，%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Single, %@"
+          }
+        }
+      }
+    },
+    "发一条试试": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send a Test"
+          }
+        }
+      }
+    },
+    "只提醒，不会自动拦截，也不会改规则。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reminders only inform. They never block anything or change your rules."
+          }
+        }
+      }
+    },
+    "只进通知中心，不弹横幅。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Goes to Notification Center without a banner."
+          }
+        }
+      }
+    },
+    "可以不写；443 或 80-443": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "optional; 443 or 80-443"
+          }
+        }
+      }
+    },
+    "在发遥测：%@，当天 %lld 次": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sent telemetry to %1$@, %2$lld× that day"
+          }
+        }
+      }
+    },
+    "在访达中显示": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show in Finder"
+          }
+        }
+      }
+    },
+    "域名或 IP；*.example.com 只含子域名，不含 example.com；* 表示所有目标": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "one domain or IP; *.example.com covers subdomains but not example.com; * means everything"
+          }
+        }
+      }
+    },
+    "复制": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duplicate"
+          }
+        }
+      }
+    },
+    "复制示例": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy Example"
+          }
+        }
+      }
+    },
+    "复制给 AI 的转换说明": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy Instructions for AI"
+          }
+        }
+      }
+    },
+    "多 %lld 台代理": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld more proxy"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld more proxies"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "多 %lld 条规则": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld more rule"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld more rules"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "始终": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Always"
+          }
+        }
+      }
+    },
+    "导入 %lld 条": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import %lld"
+          }
+        }
+      }
+    },
+    "导入…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import…"
+          }
+        }
+      }
+    },
+    "导入的档案": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Imported Profile"
+          }
+        }
+      }
+    },
+    "导入的规则排在最上面，次序不变。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Imported rules go on top, in this order."
+          }
+        }
+      }
+    },
+    "导入规则": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import Rules"
+          }
+        }
+      }
+    },
+    "导入规则…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import rules…"
+          }
+        }
+      }
+    },
+    "导出…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export…"
+          }
+        }
+      }
+    },
+    "少 %lld 台代理": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld fewer proxy"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld fewer proxies"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "少 %lld 条规则": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld fewer rule"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld fewer rules"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "已导入 %lld 条": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Imported %lld"
+          }
+        }
+      }
+    },
+    "已有同名档案": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Name already in use"
+          }
+        }
+      }
+    },
+    "已经有这条了": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Already in your rules"
+          }
+        }
+      }
+    },
+    "应用标识，例如 com.google.Chrome；* 表示任意应用": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "code-signing identifier, e.g. com.google.Chrome; * means any app"
+          }
+        }
+      }
+    },
+    "应用签名变了，或没有开发者签名": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An app’s signature changed or has no developer"
+          }
+        }
+      }
+    },
+    "当天往 %@ 发出 %@，全天上传是平时的 %lld 倍": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sent %2$@ to %1$@ that day; total upload is %3$lld× the usual"
+          }
+        }
+      }
+    },
+    "当天第一次连 %lld 个目标，最近是 %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contacted %1$lld new places that day, most recently %2$@"
+          }
+        }
+      }
+    },
+    "怎么提醒": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How"
+          }
+        }
+      }
+    },
+    "所有事件都记在「活动」页底部，打开的会标成值得看。无痕时不记录。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every event is listed at the bottom of Activity; the kinds you turn on are highlighted. Nothing is recorded in Incognito."
+          }
+        }
+      }
+    },
+    "把现在的代理、规则和出口存成档案，随时切换。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save the current proxies, rules and exit as a profile and switch any time."
+          }
+        }
+      }
+    },
+    "把现在的代理、规则和出口存进这个档案": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save the current proxies, rules and exit to this profile"
+          }
+        }
+      }
+    },
+    "按公开的遥测地址表判断；每个工具每天最多一条。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Based on public analytics addresses. At most one per tool and day."
+          }
+        }
+      }
+    },
+    "提醒": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reminders"
+          }
+        }
+      }
+    },
+    "提醒会这样出现": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This is what a reminder looks like"
+          }
+        }
+      }
+    },
+    "撤销导入": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undo Import"
+          }
+        }
+      }
+    },
+    "故障转移，%lld 台": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failover, %lld"
+          }
+        }
+      }
+    },
+    "断开一次只提醒一次。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Once per outage."
+          }
+        }
+      }
+    },
+    "新档案名": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New profile name"
+          }
+        }
+      }
+    },
+    "无痕时只提醒代理断开，不写应用和目标。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In Incognito, only proxy outages are shown, without naming apps or targets."
+          }
+        }
+      }
+    },
+    "普通应用第一次联网": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An app goes online for the first time"
+          }
+        }
+      }
+    },
+    "更新存档": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update"
+          }
+        }
+      }
+    },
+    "有改动：%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Changed: %@"
+          }
+        }
+      }
+    },
+    "有规则要走代理，但没有选代理": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Some rules use the proxy, but no proxy is selected"
+          }
+        }
+      }
+    },
+    "有问题": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Problem"
+          }
+        }
+      }
+    },
+    "格式示例": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Example"
+          }
+        }
+      }
+    },
+    "档案名": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Profile name"
+          }
+        }
+      }
+    },
+    "档案文件损坏，读不出来。原文件没有覆盖，另存成了 %@。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The profiles file is damaged and can’t be read. It wasn’t overwritten; it’s kept as %@."
+          }
+        }
+      }
+    },
+    "检查": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check"
+          }
+        }
+      }
+    },
+    "检查中": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Checking"
+          }
+        }
+      }
+    },
+    "检查结果": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Checks"
+          }
+        }
+      }
+    },
+    "正在用": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In use"
+          }
+        }
+      }
+    },
+    "正在连 %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connecting to %@"
+          }
+        }
+      }
+    },
+    "正常": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        }
+      }
+    },
+    "没在用": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not in use"
+          }
+        }
+      }
+    },
+    "没有开发者签名": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Has no developer signature"
+          }
+        }
+      }
+    },
+    "没有找到 rules 列表。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "There’s no “rules” list in it."
+          }
+        }
+      }
+    },
+    "没有签名": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "no signature"
+          }
+        }
+      }
+    },
+    "没有能导入的规则。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing here can be imported."
+          }
+        }
+      }
+    },
+    "没有选代理": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No proxy selected"
+          }
+        }
+      }
+    },
+    "没能写进磁盘，档案没有改动。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t write to disk. Your profiles are unchanged."
+          }
+        }
+      }
+    },
+    "点开会回到「活动」页，看是哪条连接。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clicking it opens Activity and shows the connection."
+          }
+        }
+      }
+    },
+    "现在用的代理和规则不受影响。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The proxies and rules in use aren’t affected."
+          }
+        }
+      }
+    },
+    "现在用的代理和规则不变，只是不再对应任何档案。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The proxies and rules in use stay; they just won’t belong to a profile any more."
+          }
+        }
+      }
+    },
+    "留意": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Note"
+          }
+        }
+      }
+    },
+    "端口要写成 443 或 80-443": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Write the port as 443 or 80-443"
+          }
+        }
+      }
+    },
+    "第 %lld 条": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No. %lld"
+          }
+        }
+      }
+    },
+    "第 %lld 条对所有应用和目标生效，排在它后面的规则都不会命中。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rule %lld matches every app and target, so no rule after it will ever apply."
+          }
+        }
+      }
+    },
+    "第一次连 %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "First contact with %@"
+          }
+        }
+      }
+    },
+    "签名和上次不同：%@ → %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Signed by someone else than before: %1$@ → %2$@"
+          }
+        }
+      }
+    },
+    "粘贴到上面，或选一个 .json 文件。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paste above, or choose a .json file."
+          }
+        }
+      }
+    },
+    "系统设置里关掉了 approute 的通知。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notifications for approute are turned off in System Settings."
+          }
+        }
+      }
+    },
+    "系统通知": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "System notifications"
+          }
+        }
+      }
+    },
+    "缺少 app": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "app is missing"
+          }
+        }
+      }
+    },
+    "缺少 host": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "host is missing"
+          }
+        }
+      }
+    },
+    "联网时才检查；同一个文件只提醒一次。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Checked when the app goes online. Once per file."
+          }
+        }
+      }
+    },
+    "规则改过": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "rules edited"
+          }
+        }
+      }
+    },
+    "负载均衡，%lld 台": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Load balancing, %lld"
+          }
+        }
+      }
+    },
+    "走代理的连接会断开，不会改成直连。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proxied connections are dropped. They don’t go direct."
+          }
+        }
+      }
+    },
+    "转换好的规则": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Converted rules"
+          }
+        }
+      }
+    },
+    "载入…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Load…"
+          }
+        }
+      }
+    },
+    "载入「%@」": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Load “%@”"
+          }
+        }
+      }
+    },
+    "载入前的配置": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Before loading"
+          }
+        }
+      }
+    },
+    "载入后，有问题的连接会断开，不会改成直连。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "After loading, affected connections are dropped. They don’t go direct."
+          }
+        }
+      }
+    },
+    "达到这个应用平时一天的 3 倍；记录不满 7 天时，超过 50 MB 就提醒。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Three times the app’s usual day. Until 7 days are recorded, anything over 50 MB to one place counts."
+          }
+        }
+      }
+    },
+    "返回修改": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back"
+          }
+        }
+      }
+    },
+    "这个文件不是 approute 导出的档案。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This file isn’t a profile exported from approute."
+          }
+        }
+      }
+    },
+    "这个文件读不出来。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This file can’t be read."
+          }
+        }
+      }
+    },
+    "选文件…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose File…"
+          }
+        }
+      }
+    },
+    "重命名": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rename"
+          }
+        }
+      }
+    },
+    "重命名…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rename…"
+          }
+        }
+      }
+    },
+    "重命名「%@」": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rename “%@”"
+          }
+        }
+      }
+    },
+    "重新检查": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check Again"
+          }
+        }
+      }
+    },
+    "由 %@ 启动": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "started by %@"
+          }
+        }
+      }
+    },
+    "由谁启动": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Started by"
+          }
+        }
+      }
+    },
+    "包括它启动的程序": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Include programs it starts"
+          }
+        }
+      }
+    },
+    "例如在终端里运行的 curl、git、python3，隔了几层也算。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Such as curl, git or python3 run in a terminal."
+          }
+        }
+      }
+    },
+    "%@ 和它启动的程序": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ and what it starts"
+          }
+        }
+      }
+    },
+    "；由 %@ 启动时命中第 %lld 条": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "; if started by %1$@, rule %2$lld"
+          }
+        }
+      }
+    },
+    "为 %@ 启动的所有程序建规则…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rule for everything %@ starts…"
+          }
+        }
+      }
+    },
+    "includeLaunched 只能是 true 或 false": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "includeLaunched must be true or false"
+          }
+        }
+      }
+    },
+    "关闭无痕": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn off incognito"
+          }
+        }
+      }
+    },
+    "全部": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All"
+          }
+        }
+      }
+    },
+    "重要": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Important"
+          }
+        }
+      }
+    },
+    "无痕开着，连接只显示不保存，也不记事件。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Incognito is on: connections are shown but not saved, and no events are recorded."
+          }
+        }
+      }
+    },
+    "还没有记录。连接、新应用、规则和代理的变动会一条条出现在这里。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing yet. Connections, new apps, and rule and proxy changes appear here line by line."
+          }
+        }
+      }
+    },
+    "还没有事件": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No events yet"
+          }
+        }
+      }
+    },
+    "开始接管": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Took over traffic"
+          }
+        }
+      }
+    },
+    "停止接管，应用全部直连": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stopped; all apps connect directly"
+          }
+        }
+      }
+    },
+    "网络扩展出问题了": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The network extension has a problem"
+          }
+        }
+      }
+    },
+    "代理恢复了": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The proxy works again"
+          }
+        }
+      }
+    },
+    "代理恢复了：%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The proxy works again: %@"
+          }
+        }
+      }
+    },
+    "没有选用代理": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No proxy selected"
+          }
+        }
+      }
+    },
+    "换用代理 %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Switched to proxy %@"
+          }
+        }
+      }
+    },
+    "加了规则：%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rule added: %@"
+          }
+        }
+      }
+    },
+    "加了 %lld 条规则": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld rules added"
+          }
+        }
+      }
+    },
+    "删了 %lld 条规则": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rules removed: %lld"
+          }
+        }
+      }
+    },
+    "改了规则": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rules changed"
+          }
+        }
+      }
+    },
+    "第一次联网": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "First time online"
+          }
+        }
+      }
+    },
+    "查看步骤": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show Steps"
+          }
+        }
+      }
+    },
+    "允许后这里会自动关闭，开始接管。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Once allowed, this closes and routing starts."
+          }
+        }
+      }
+    },
+    "基于 zyonlab 的 Appidge 修改的非官方版本，与 zyonlab 无关，仅限非商业用途。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unofficial version based on Appidge by zyonlab. Not affiliated with zyonlab. Noncommercial use only."
+          }
+        }
+      }
+    }
+  }
+}

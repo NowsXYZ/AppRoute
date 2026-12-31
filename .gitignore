@@ -1,0 +1,13 @@
+.DS_Store
+.build/
+.swiftpm/
+/build/
+*.xcodeproj/
+DerivedData/
+xcuserdata/
+*.dmg
+*.p8
+*.p12
+*.provisionprofile
+.env
+.claude/

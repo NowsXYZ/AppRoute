@@ -1,0 +1,58 @@
+import Darwin
+import EngineKit
+import Foundation
+
+/// 从 `NEFlowMetaData.sourceAppAuditToken` 解出真实 PID,再用 `proc_pidpath` 查它的可执行文件
+/// 路径——`sourceAppSigningIdentifier`(签名标识)之外的第二个来源身份信号。
+///
+/// 为什么需要它:未签名/ad-hoc 签名的本地代理软件(如 xray/myproxy)常常不止一个进程,
+/// `sourceAppSigningIdentifier` 对同一个软件的不同进程可能不一致(真机验证实测:监听配置端口的
+/// 那个报 `com.example.myproxy`,它另一个做实际出站连接的进程却报成 `a.out`)——单靠签名标识
+/// 排除只精确匹配了其中一个,见 PROGRESS.md 记录的那次真实回归。可执行文件路径更稳:同一个软件
+/// 安装的多个进程通常共享同一个(或高度相关的)可执行文件。这个技巧照抄自开源的 Proxifier 替代品
+/// ProxyBridge(github.com/InterceptSuite/ProxyBridge,`AppProxyProvider.swift`)。
+///
+/// 带小缓存(同 flow 的多次读写不会重复触发系统调用);缓存满了整体清空重建
+/// (进程量级不大,懒得做 LRU)。
+enum ProcessPathResolver {
+    private static let lock = NSLock()
+    // `nonisolated(unsafe)`:这个全局可变字典完全由上面那把 NSLock 保护(每次读写都在
+    // lock/unlock 之间),我们自己担起这份线程安全——同 `NEFlowTransport`/`ProxyExtensionProvider`
+    // 里其它 `@unchecked Sendable`/锁保护全局态的既有先例,不是绕过检查。
+    private static nonisolated(unsafe) var cache: [Data: [ProcessAncestry.Member]] = [:]
+    private static let cacheMaxSize = 512
+
+    /// The process first, then whatever started it; see ``ProcessAncestry``. Empty when it has already quit.
+    /// Cached per audit token, which unlike a bare pid is never reused for another process.
+    static func members(from auditToken: Data?) -> [ProcessAncestry.Member] {
+        guard let auditToken, let pid = pid(fromAuditToken: auditToken) else { return [] }
+        if let cached = lock.withLock({ cache[auditToken] }) { return cached }
+        let members = ProcessAncestry.system.members(ofPid: pid)
+        guard !members.isEmpty else { return [] }
+        lock.withLock {
+            if cache.count >= cacheMaxSize { cache.removeAll(keepingCapacity: true) }
+            cache[auditToken] = members
+        }
+        return members
+    }
+
+    /// 从可执行文件路径取最后一段路径分量,作为人类可读的进程名——比如
+    /// `/Users/me/.myproxy/xray-core/xray` → `xray`,比未签名进程的 `sourceAppSigningIdentifier`
+    /// (常是无意义的 `a.out`)可读得多。路径为空/解不出最后一段时返回 nil。
+    static func displayName(fromExecutablePath path: String) -> String? {
+        let name = (path as NSString).lastPathComponent
+        return name.isEmpty ? nil : name
+    }
+
+    /// `audit_token_t` 是 8 个 `UInt32`;PID 按 Darwin 惯例在下标 5(ProxyBridge 与多个开源
+    /// 实现一致的读法,不是我们自己猜的)。长度不对就是意外形态,不强行解析。
+    /// 非 private:「来源即上游」环判定需要 flow 的 pid 采样进程家族(见 `FlowOrigin.pid`)。
+    static func pid(fromAuditToken data: Data) -> pid_t? {
+        guard data.count == MemoryLayout<audit_token_t>.size else { return nil }
+        return data.withUnsafeBytes { ptr -> pid_t in
+            guard let base = ptr.baseAddress else { return 0 }
+            let token = base.assumingMemoryBound(to: UInt32.self)
+            return pid_t(token[5])
+        }
+    }
+}

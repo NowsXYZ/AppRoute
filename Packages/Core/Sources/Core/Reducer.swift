@@ -1,0 +1,331 @@
+public enum Reducer {
+    public static func reduce(_ state: AppState, _ action: Action) -> (AppState, [Effect]) {
+        let (next, effects) = dispatch(state, action)
+        return (trackUnsaved(from: state, to: next, action), effects)
+    }
+
+    private static func dispatch(_ state: AppState, _ action: Action) -> (AppState, [Effect]) {
+        // reduce 是纯粹的分派表，按领域拆成几组 switch，让每个 switch 的分支数保持在
+        // cyclomatic_complexity 阈值内——不是真有分支逻辑，只是 Action 的 case 多。
+        // 前两组不匹配就返回 nil 交给下一组，最后一组兜底非可选。
+        reduceProxyConfig(state, action)
+            ?? reduceMatchRules(state, action)
+            ?? reduceProcessAndFlow(state, action)
+            ?? reduceRuntimeSignals(state, action)
+            ?? reduceConfigSync(state, action)
+            ?? reduceSettings(state, action)
+            ?? reduceConnectionLog(state, action)
+            ?? reduceAppCheck(state, action)
+            ?? reduceIncognito(state, action)
+            ?? reduceLicenseFlow(state, action)
+            ?? reduceLicenseValidation(state, action)
+            ?? reduceTrial(state, action)
+            ?? reduceLifecycle(state, action)
+    }
+
+    /// 代理服务器配置这一组 action。
+    private static func reduceProxyConfig(_ state: AppState, _ action: Action) -> (AppState, [Effect])? {
+        switch action {
+        case .addProxyServer(let server):
+            return addProxyServer(server, state)
+        case .updateProxyServer(let server):
+            return updateProxyServer(server, state)
+        case .removeProxyServer(let id):
+            return removeProxyServer(id, state)
+        case .setActiveProxyServer(let id):
+            return setActiveProxyServer(id, state)
+        case .setProxyRoutingMode(let mode):
+            return setProxyRoutingMode(mode, state)
+        default:
+            return nil
+        }
+    }
+
+    /// 细粒度规则表这一组 action。
+    private static func reduceMatchRules(_ state: AppState, _ action: Action) -> (AppState, [Effect])? {
+        switch action {
+        case .addMatchRule(let rule):
+            return addMatchRule(rule, state)
+        case .updateMatchRule(let id, let appPattern, let hostPattern, let portRange, let action, let proxyServerID, let includesLaunched):
+            return updateMatchRule(
+                ProxyMatchRule(id: id, appPattern: appPattern, hostPattern: hostPattern,
+                               portRange: portRange, action: action, proxyServerID: proxyServerID, includesLaunched: includesLaunched),
+                state
+            )
+        case .removeMatchRule(let id):
+            return removeMatchRule(id, state)
+        case .importMatchRules(let rules):
+            return importMatchRules(rules, state)
+        case .removeMatchRules(let ids):
+            return removeMatchRules(ids, state)
+        case .reorderMatchRules(let order):
+            return reorderMatchRules(order, state)
+        case .setMatchRuleEnabled(let id, let enabled):
+            return setMatchRuleEnabled(id: id, enabled: enabled, state)
+        default:
+            return nil
+        }
+    }
+
+    /// 进程发现 / 规则 / 流量计量 / 引擎失败这一组。
+    private static func reduceProcessAndFlow(_ state: AppState, _ action: Action) -> (AppState, [Effect])? {
+        switch action {
+        case .processDiscovered(let id, let displayName, let executablePath):
+            return processDiscovered(id: id, displayName: displayName, executablePath: executablePath, state)
+        case .assignRule(let processID, let rule, let proxyServerID):
+            return assignRule(processID: processID, rule: rule, proxyServerID: proxyServerID, state)
+        case .flowStatsDeltaReceived(let deltas, _):
+            return flowStatsDeltaReceived(deltas, state)
+        case .engineFailure(let reason):
+            return engineFailure(reason: reason, state)
+        default:
+            return nil
+        }
+    }
+
+    /// 目录 / 诊断 / 引导 / 启动这一组——放在链尾，兜底非可选。
+    private static func reduceLifecycle(_ state: AppState, _ action: Action) -> (AppState, [Effect]) {
+        switch action {
+        case .directoryScanned(let entries):
+            return directoryScanned(entries, state)
+        case .requestDiagnostic(let processID, let kinds):
+            return requestDiagnostic(processID: processID, kinds: kinds, state)
+        case .diagnosticResultReceived(let processID, let kind, let passed, let detail):
+            return diagnosticResultReceived(processID: processID, kind: kind, passed: passed, detail: detail, state)
+        case .onboardingCompleted:
+            return onboardingCompleted(state)
+        case .reopenOnboarding:
+            return reopenOnboarding(state)
+        case .appLaunched:
+            return appLaunched(state)
+        case .resyncExtension:
+            return resyncExtension(state)
+        default:
+            // 只可能是前面几组已处理的 case，reduce 不会走到这里。
+            return (state, [])
+        }
+    }
+
+    /// 连接日志这一组 action（从 `reduceLifecycle` 拆出，压 cyclomatic_complexity 阈值）。
+    private static func reduceConnectionLog(_ state: AppState, _ action: Action) -> (AppState, [Effect])? {
+        switch action {
+        case .connectionEventReceived(let entry):
+            return connectionEventReceived(entry, state)
+        case .connectionEventsReceived(let entries):
+            return connectionEventsReceived(entries, state)
+        case .clearConnectionLog:
+            return clearConnectionLog(state)
+        default:
+            return nil
+        }
+    }
+
+    /// 路由相关状态变了就产出"把完整规则集推给扩展"的 effect。**规则表是唯一的路由真相**:
+    /// `assignments` 恒为空——每进程规则经 `assignRule` 已派生为表里的「进程 × * × *」规则,
+    /// 若继续并行下发 `MonitoredProcess.rule` 快照,用户在「规则」页删掉派生规则后,扩展的
+    /// 每进程兜底还按旧快照路由,规则页与实际路由就地失联(真机实锤的"删了规则不生效")。
+    ///
+    /// 引擎异常时**照样推真实规则**:接管期间出了问题就连不上,绝不悄悄改成直连。要恢复直连由用户
+    /// 自己停止接管或退出 approute。
+    ///
+    /// 非 private:规则表操作拆到 ReducerMatchRules.swift(压 file_length,同扩展侧拆文件先例)。
+    static func ruleSetPush(_ state: AppState) -> Effect {
+        .applyRuleSet(assignments: [:], matchRules: state.rules)
+    }
+
+    private static func processDiscovered(
+        id: ProcessID, displayName: String, executablePath: String, _ state: AppState
+    ) -> (AppState, [Effect]) {
+        var state = state
+        if state.processes[id] == nil {
+            state.processes[id] = MonitoredProcess(id: id, displayName: displayName, executablePath: executablePath)
+        }
+        return (state, [])
+    }
+
+    /// 每进程规则**统一收编进规则表**:除了更新 `processes[id].rule`(「应用」表的显示 + 持久化),
+    /// 还派生一条「该进程 × 任意主机 × 任意端口」的规则,按 `addMatchRule` 同一套去重/置顶语义
+    /// upsert 到表首。这保证「时间倒排、最新覆盖」跨两种入口(应用表右键 / 连接右键)一致成立:
+    /// 扩展的匹配器只看规则表的从上到下顺序,新做的每进程修改必然压过更早的连接级规则;显式改回
+    /// 「直连」也因此可表达、可下发(以前 `.direct` 在下发时被剥掉,只能靠"缺席"表示)。
+    /// 派生规则的 id 确定(`process:<id>`)——reduce 是纯函数,不能造随机 UUID;去重键命中时
+    /// 沿用表里现有那条,id 只在首次创建时用到。
+    private static func assignRule(processID: ProcessID, rule: ProxyRule, proxyServerID: ProxyServerID? = nil, _ state: AppState) -> (AppState, [Effect]) {
+        var state = state
+        state.processes[processID]?.rule = rule
+        let derived = ProxyMatchRule(
+            id: derivedRuleID(for: processID),
+            appPattern: processID.value, hostPattern: "*", portRange: nil, action: rule,
+            proxyServerID: rule == .proxied ? proxyServerID : nil
+        )
+        state = upsertingMatchRule(derived, state)
+        return (state, [ruleSetPush(state)])
+    }
+
+    /// 只累计字节;速率是「现在」的瞬时量,不属于 state(见 `AppFeature.TrafficRates`)。
+    private static func flowStatsDeltaReceived(_ deltas: [ProcessID: FlowStatsDelta], _ state: AppState) -> (AppState, [Effect]) {
+        var state = state
+        for (id, delta) in deltas { state.processes[id]?.stats.apply(delta) }
+        return (state, [])
+    }
+
+    /// 引擎异常:只标记不健康让界面提醒,规则一条不动、也不撤回(见 `ruleSetPush`)。
+    private static func engineFailure(reason: String, _ state: AppState) -> (AppState, [Effect]) {
+        var state = state
+        state.isEngineHealthy = false
+        return (state, [.log("engine failure, rules kept: \(reason)")])
+    }
+
+    private static func directoryScanned(_ entries: [DirectoryEntry], _ state: AppState) -> (AppState, [Effect]) {
+        var state = state
+        for entry in entries {
+            state.catalog[entry.id] = entry
+            if state.processes[entry.id] == nil {
+                state.processes[entry.id] = MonitoredProcess(
+                    id: entry.id, displayName: entry.displayName, executablePath: entry.executablePath
+                )
+            }
+        }
+        return (state, [])
+    }
+
+    private static func requestDiagnostic(
+        processID: ProcessID, kinds: [DiagnosticKind], _ state: AppState
+    ) -> (AppState, [Effect]) {
+        (state, [.runDiagnostic(processID: processID, kinds: kinds)])
+    }
+
+    private static func diagnosticResultReceived(
+        processID: ProcessID, kind: DiagnosticKind, passed: Bool, detail: String, _ state: AppState
+    ) -> (AppState, [Effect]) {
+        var state = state
+        state.diagnostics[processID, default: [:]][kind] = DiagnosticOutcome(passed: passed, detail: detail)
+        return (state, [])
+    }
+
+    private static func onboardingCompleted(_ state: AppState) -> (AppState, [Effect]) {
+        var state = state
+        state.hasCompletedOnboarding = true
+        return (state, [])
+    }
+
+    /// 重新进入引导(测试用):置回未完成,主窗口据此重显 OnboardingView。仅翻状态,不动其它配置。
+    private static func reopenOnboarding(_ state: AppState) -> (AppState, [Effect]) {
+        var state = state
+        state.hasCompletedOnboarding = false
+        return (state, [])
+    }
+
+    private static func appLaunched(_ state: AppState) -> (AppState, [Effect]) {
+        (state, [.scanDirectory])
+    }
+
+    /// 只清 `connectionLog` 这张表,不碰 `processes`(累计流量/规则是独立概念,用户清的是
+    /// "这些行不想再看见",不是"忘掉这些进程")。已经是空的就是纯 no-op,不必让磁盘也白跑一趟。
+    private static func clearConnectionLog(_ state: AppState) -> (AppState, [Effect]) {
+        guard !state.connectionLog.isEmpty else { return (state, []) }
+        var state = state
+        state.connectionLog = []
+        return (state, [.clearConnectionLogFile])
+    }
+
+    /// 全量重推当前配置给扩展——state 原样不动,只产出一串"把现状推下去"的 effect。
+    /// 顺序固定(便于测试断言 + 确定性):**排除名单 → 代理配置 → 路由模式 → 抓包 → UDP 策略
+    /// → 规则集(最后)**。排除名单必须先落地、规则集最后放行:扩展升级/重启后的第一波 flow
+    /// 若在排除缺席时先收到通配「走代理」规则,本地代理的出站会被短暂代理回它自己——真机实锤的
+    /// 秒级真环窗口(活动栏里 xray 走「代理·SOCKS5」那批)。
+    /// 每一条都用现有的推送 effect(和用户改动时走的是同一批),扩展侧幂等接收。
+    /// 用途见 `Action.resyncExtension`:XPC(重)连上、或启动恢复完成后触发一次。
+    /// **恢复门**:启动恢复/档案重放完成前是纯 no-op——那时的 state 是空/半截的,推出去等于
+    /// 主动清空扩展(真机实锤的分叉毒药,见 `AppState.isConfigurationReplayComplete`)。
+    /// 非 private:配置对账失配的自愈(ReducerSettings.configFingerprintReported)复用同一份
+    /// 全量推送(跨文件 extension,同 reduceSettings 先例)。
+    static func resyncExtension(_ state: AppState) -> (AppState, [Effect]) {
+        guard state.isConfigurationReplayComplete else { return (state, []) }
+        return (state, [
+            state.originExclusionsPush,
+            .applyIncognito(state.isIncognito),
+            proxyConfigPush(state),
+            .applyRoutingMode(state.proxyRoutingMode),
+            .applyPacketCapture(state.capturesPackets),
+            .applyUDPPolicy(state.udpPolicy),
+            ruleSetPush(state)
+        ])
+    }
+
+    /// 代理配置发生真实变更后，产出"把当前完整配置推给扩展"的 effect。servers 按 id 排序，
+    /// 让推送内容确定、幂等，也便于测试断言。
+    private static func proxyConfigPush(_ state: AppState) -> Effect {
+        .applyProxyConfig(
+            servers: state.proxyServers.values.sorted { $0.id.value < $1.id.value },
+            activeID: state.activeProxyServerID
+        )
+    }
+
+    private static func addProxyServer(_ server: ProxyServer, _ state: AppState) -> (AppState, [Effect]) {
+        var state = state
+        state.proxyServers[server.id] = server
+        // 第一台被加入的代理自动选为 active，省去用户还得再点一下选中。
+        let isFirstProxy = state.activeProxyServerID == nil
+        if isFirstProxy {
+            state.activeProxyServerID = server.id
+        }
+        // 「配置过代理时默认走代理」（CLAUDE.md §1 核心语义）。扩展的路由回落是
+        // 规则表 → 每进程规则 → 默认 .direct（fail-open 安全网，不能改：规则下发失败时宁可直连
+        // 也绝不黑洞网络）。所以这条语义要靠一条**真实存在、可见可改可删**的兜底规则来表达，
+        // 而不是藏在代码里的隐式行为——与仓库既有的「自动旁路不是黑盒，如实列出」一致。
+        //
+        // 只在「第一台代理 + 规则表还是空的」时建：用户已经在管规则了就别替他做主；
+        // 他删掉这条兜底（想默认直连）之后再加代理，也不会被塞回来（那时已不是第一台）。
+        // 顺序天然正确：新规则插在表首，这条兜底在引导期落到最底，之后每条具体规则都压在它上面。
+        guard isFirstProxy, state.rules.isEmpty else {
+            return (state, [proxyConfigPush(state)])
+        }
+        state = upsertingMatchRule(defaultCatchAllRule, state)
+        return (state, [proxyConfigPush(state), ruleSetPush(state)])
+    }
+
+    /// 加入首台代理时自动建的兜底规则：任意进程 × 任意主机 × 任意端口 → 走代理。
+    /// `proxyServerID` 留空 = 跟随全局活动代理 / 路由模式，换代理不必改规则。
+    /// id 确定（同 `derivedRuleID` 的做法），reducer 因此保持纯函数、不生成 UUID。
+    static let defaultCatchAllRule = ProxyMatchRule(
+        id: RuleID("default:catch-all"),
+        appPattern: "*", hostPattern: "*", portRange: nil,
+        action: .proxied, proxyServerID: nil, isEnabled: true
+    )
+
+    private static func updateProxyServer(_ server: ProxyServer, _ state: AppState) -> (AppState, [Effect]) {
+        var state = state
+        // 只更新已存在的，不借 update 之名做插入（插入走 addProxyServer）。无变更不推送。
+        guard state.proxyServers[server.id] != nil else { return (state, []) }
+        state.proxyServers[server.id] = server
+        return (state, [proxyConfigPush(state)])
+    }
+
+    private static func removeProxyServer(_ id: ProxyServerID, _ state: AppState) -> (AppState, [Effect]) {
+        var state = state
+        // 不存在就是 no-op，不推送。
+        guard state.proxyServers[id] != nil else { return (state, []) }
+        state.proxyServers[id] = nil
+        if state.activeProxyServerID == id {
+            state.activeProxyServerID = nil
+        }
+        return (state, [proxyConfigPush(state)])
+    }
+
+    private static func setProxyRoutingMode(_ mode: ProxyRoutingMode, _ state: AppState) -> (AppState, [Effect]) {
+        var state = state
+        state.proxyRoutingMode = mode
+        return (state, [.applyRoutingMode(mode)])
+    }
+
+    private static func setActiveProxyServer(_ id: ProxyServerID?, _ state: AppState) -> (AppState, [Effect]) {
+        var state = state
+        // nil 明确表示"清空 active"；非 nil 但指向不存在的 id 则拒绝（保持原 active），不推送。
+        if let id, state.proxyServers[id] == nil {
+            return (state, [])
+        }
+        state.activeProxyServerID = id
+        return (state, [proxyConfigPush(state)])
+    }
+}
