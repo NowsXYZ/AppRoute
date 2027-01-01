@@ -40,7 +40,7 @@ macOS 只加载带 Network Extension 权限签名的系统扩展，未签名的�
 
 ## CI/CD
 
-- `ci.yml`：推送 `main` 或提 PR 时运行 Swift package 测试、界面测试和 SwiftLint。
+- `ci.yml`：提 PR 时运行 Swift package 测试、界面测试和 SwiftLint。
 - `package.yml`：手动运行，或推送与 `project.yml` 中 `MARKETING_VERSION` 一致的 `main-vX.Y.Z` 标签时，生成经 Developer ID 签名和 Apple 公证的 arm64 DMG，保存为 Actions artifact，不创建 Release。推送标签时还会发布到 CDN，已安装的应用随后自动升级。签名使用组织 secrets `APPLE_SIGN_*` / `APPLE_NOTARY_*`。缺少描述文件时只生成文件名带 `unsigned` 的未签名 DMG，不能接管流量。
 
 发布新版本：
