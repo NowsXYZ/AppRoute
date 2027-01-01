@@ -28,6 +28,13 @@ struct MenuBarView: View {
                 .buttonStyle(PanelRowStyle()).foregroundStyle(.theme(Theme.accent)).padding(.vertical, 3)
                 line
             }
+            if let version = AppUpdater.shared.readyVersion {
+                Button { AppUpdater.shared.checkOrInstall() } label: {
+                    Label("重启并升级到 \(version)", systemImage: "arrow.down.circle").frame(maxWidth: .infinity, alignment: .leading)
+                }
+                .buttonStyle(PanelRowStyle()).foregroundStyle(.theme(Theme.accent)).padding(.vertical, 3)
+                line
+            }
             LiveScope(store: store) { traffic }
             line
             footer
@@ -183,6 +190,7 @@ struct MenuBarView: View {
                 Button("重启接管") { TakeoverActions.restart() }.disabled(!store.state.isLicenseActive)
                 Button("紧急恢复直连（重置接管）") { TransparentProxyController.reset() }
                 Divider()
+                UpdateButton()
                 Button("关于 AppRoute…") { openWindow(id: AppWindowID.about); NSApp.activate() }
                 Divider()
                 Button("退出 AppRoute") { NSApp.terminate(nil) }.keyboardShortcut("q")

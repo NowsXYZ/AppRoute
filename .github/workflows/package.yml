@@ -1,6 +1,7 @@
 # Builds, signs and notarizes the arm64 DMG and keeps it as a workflow artifact.
 # Until the APPLE_PROFILE_* secrets are filled in (see README.md) it builds a DMG marked "unsigned" instead,
 # which opens but can't take over traffic.
+# A main-vX.Y.Z tag also publishes the DMG to the CDN, where installed copies pick it up.
 # It deliberately does not create a GitHub Release.
 name: Package
 
@@ -21,6 +22,10 @@ jobs:
   build:
     runs-on: xcode-27
     timeout-minutes: 60
+    outputs:
+      version: ${{ steps.dmg.outputs.version }}
+      dmg: ${{ steps.dmg.outputs.dmg }}
+      signed: ${{ steps.dmg.outputs.signed }}
     env:
       DEVELOPER_DIR: /Applications/Xcode_27.3.app/Contents/Developer
     steps:
@@ -116,6 +121,11 @@ jobs:
           APP=build/export/approute.app
           EXT="$APP/Contents/Library/SystemExtensions/xyz.nows.approute.ProxyExtension.systemextension"
           codesign --verify --deep --strict --verbose=2 "$APP"
+          # The updater must carry our signature too, or the app can't load it.
+          SPARKLE="$APP/Contents/Frameworks/Sparkle.framework"
+          for bundle in "$SPARKLE" "$SPARKLE/Versions/B/Autoupdate" "$SPARKLE/Versions/B/Updater.app"; do
+            codesign -dvv "$bundle" 2>&1 | grep -x 'TeamIdentifier=SWKH4B9DH8'
+          done
           for bundle in "$APP" "$EXT"; do
             codesign -dvv --entitlements - --xml "$bundle" 2>&1 | grep -aE 'Identifier=|Authority=Developer|flags|Timestamp|networkextension'
           done
@@ -129,6 +139,7 @@ jobs:
           done
 
       - name: Create DMG
+        id: dmg
         run: |
           DMG="AppRoute-${VERSION}-macos-arm64.dmg"
           [[ "${SIGN:-}" == "1" ]] || DMG="AppRoute-${VERSION}-macos-arm64-unsigned.dmg"
@@ -147,6 +158,7 @@ jobs:
           fi
           shasum -a 256 "$DMG" | tee "$DMG.sha256"
           echo "DMG=$DMG" >> "$GITHUB_ENV"
+          { echo "version=$VERSION"; echo "dmg=$DMG"; echo "signed=${SIGN:-0}"; } >> "$GITHUB_OUTPUT"
 
       - name: Notarize
         if: env.SIGN == '1'
@@ -184,3 +196,36 @@ jobs:
       - name: Clean up keychain
         if: always() && env.KEYCHAIN != ''
         run: security delete-keychain "$KEYCHAIN" || true
+
+  publish:
+    needs: build
+    if: github.ref_type == 'tag'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Refuse unsigned builds
+        if: needs.build.outputs.signed != '1'
+        run: |
+          echo "::error::an unsigned build can't be published"
+          exit 1
+
+      - uses: actions/checkout@v4
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: ${{ needs.build.outputs.dmg }}
+          path: dist
+
+      - name: Publish to the CDN
+        env:
+          VERSION: ${{ needs.build.outputs.version }}
+          BUILD: ${{ github.run_number }}
+          DMG: dist/${{ needs.build.outputs.dmg }}
+          SPARKLE_PRIVATE_KEY: ${{ secrets.SPARKLE_PRIVATE_KEY }}
+          R2_ACCOUNT_ID: ${{ vars.R2_ACCOUNT_ID }}
+          R2_BUCKET: ${{ vars.R2_BUCKET }}
+          R2_PUBLIC_URL: ${{ vars.R2_PUBLIC_URL }}
+          AWS_ACCESS_KEY_ID: ${{ vars.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+        run: bash scripts/publish-cdn.sh
