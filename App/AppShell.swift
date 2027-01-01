@@ -27,7 +27,10 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     /// (旧实例正随即退出),不能自杀。
     func applicationDidFinishLaunching(_ notification: Notification) {
         UNUserNotificationCenter.current().delegate = self
-        guard let incumbent else { return }
+        guard let incumbent else {
+            AppUpdater.shared.start()
+            return
+        }
         incumbent.activate()
         NSApp.terminate(nil)
     }

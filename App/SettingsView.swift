@@ -79,6 +79,7 @@ private struct GeneralSettings: View {
     @AppStorage(AppLanguage.storageKey) private var appLanguage: AppLanguage = AppLanguage.defaultLanguage
     @State private var loginItem = SMAppService.mainApp.status
     @State private var loginItemError: String?
+    private let updater = AppUpdater.shared
 
     var body: some View {
         Form {
@@ -113,7 +114,15 @@ private struct GeneralSettings: View {
                 .onChange(of: appLanguage) { _, newValue in LanguageBootstrap.switchTo(newValue) }
             }
             Section {
-                Text("版本 \(AboutView.shortVersion)（构建 \(AboutView.buildVersion)）")
+                LabeledContent {
+                    UpdateButton().clickable()
+                } label: {
+                    Text("版本 \(AboutView.shortVersion)（构建 \(AboutView.buildVersion)）")
+                }
+                Toggle(isOn: Binding(get: { updater.isAutomatic }, set: { updater.setAutomatic($0) })) {
+                    SettingLabel("自动升级", "自动下载新版本，等你离开电脑 10 分钟后重启换上，接管会中断几秒。关闭后有新版本时先问你。")
+                }
+                .disabled(!updater.isAvailable)
             }
         }
         .onAppear(perform: reload)

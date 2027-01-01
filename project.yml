@@ -19,6 +19,9 @@ packages:
     path: Packages/EngineKit
   AppFeature:
     path: Packages/AppFeature
+  Sparkle:
+    url: https://github.com/sparkle-project/Sparkle
+    exactVersion: 2.11.2
 
 settingGroups:
   common:
@@ -62,6 +65,7 @@ targets:
       - package: Core
       - package: IPCContract
       - package: AppFeature
+      - package: Sparkle
       - target: ProxyExtension
         embed: true
     scheme:

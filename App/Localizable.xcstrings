@@ -7915,6 +7915,46 @@
           }
         }
       }
+    },
+    "检查更新…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check for Updates…"
+          }
+        }
+      }
+    },
+    "重启并升级到 %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restart and Update to %@"
+          }
+        }
+      }
+    },
+    "自动升级": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update automatically"
+          }
+        }
+      }
+    },
+    "自动下载新版本，等你离开电脑 10 分钟后重启换上，接管会中断几秒。关闭后有新版本时先问你。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Downloads new versions, then restarts to install them once you have been away for 10 minutes. Takeover pauses for a few seconds. When off, AppRoute asks first."
+          }
+        }
+      }
     }
   }
 }
