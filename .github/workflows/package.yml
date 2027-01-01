@@ -148,14 +148,22 @@ jobs:
           ditto build/export/approute.app "$STAGE/approute.app"
           cp LICENSE "$STAGE/LICENSE.txt"
           ln -s /Applications "$STAGE/Applications"
+          # hdiutil sometimes fails, or reports success but leaves an image notarytool won't take.
+          make_dmg() {
+            hdiutil create -volname "AppRoute" -srcfolder "$STAGE" -fs HFS+ -format UDZO -ov "$DMG" || return 1
+            if [[ "${SIGN:-}" == "1" ]]; then
+              codesign --force --timestamp --keychain "$KEYCHAIN" --sign "$IDENTITY" "$DMG" || return 1
+            fi
+            [[ "$(tail -c 512 "$DMG" | head -c 4 | xxd -p)" == "6b6f6c79" ]] || { echo "no UDIF trailer"; return 1; }
+            hdiutil verify "$DMG"
+          }
           for i in 1 2 3 4 5; do
-            hdiutil create -volname "AppRoute" -srcfolder "$STAGE" -fs HFS+ -format UDZO -ov "$DMG" && break
+            make_dmg && break
+            file "$DMG" || true
             [[ $i == 5 ]] && exit 1
+            rm -f "$DMG"
             sleep 5
           done
-          if [[ "${SIGN:-}" == "1" ]]; then
-            codesign --force --timestamp --keychain "$KEYCHAIN" --sign "$IDENTITY" "$DMG"
-          fi
           shasum -a 256 "$DMG" | tee "$DMG.sha256"
           echo "DMG=$DMG" >> "$GITHUB_ENV"
           { echo "version=$VERSION"; echo "dmg=$DMG"; echo "signed=${SIGN:-0}"; } >> "$GITHUB_OUTPUT"
@@ -174,7 +182,8 @@ jobs:
             echo "$APPLE_NOTARY_KEY" | base64 --decode > "$KEY"
           fi
           AUTH=(--key "$KEY" --key-id "$APPLE_NOTARY_KEY_ID" --issuer "$APPLE_NOTARY_ISSUER")
-          RESULT="$(xcrun notarytool submit "$DMG" "${AUTH[@]}" --wait --timeout 30m --output-format json)"
+          # --force skips only the local file type check, which "Create DMG" has done; Apple still judges the image.
+          RESULT="$(xcrun notarytool submit "$DMG" --force "${AUTH[@]}" --wait --timeout 30m --output-format json)"
           echo "$RESULT"
           xcrun notarytool log "$(echo "$RESULT" | jq -r .id)" "${AUTH[@]}" || true
           rm -f "$KEY"
